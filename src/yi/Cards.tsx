@@ -13,9 +13,15 @@ import { book, trigrams, verseName, type Figure } from "./changes";
 import wings from "./wings.json";
 import { Place, Sources } from "./ReadingGuide";
 import { Both, Label, Yearning } from "./Bilingual";
-import { aspectNames, aspectText, figureText, principleText } from "./texts";
-import { Diagram } from "./Diagram";
-import { contrasts, identical } from "./prompts";
+import {
+  aspectNames,
+  aspectText,
+  figureText,
+  lineText,
+  principleText,
+} from "./texts";
+import { Diagram, Mark } from "./Diagram";
+import { contrasts, identical, type Pair } from "./prompts";
 import plates from "./plates.json";
 import principles from "./principles.json" with { type: "json" };
 import { aspects, compare, pairs, readingFor, type Aspect } from "./aspects";
@@ -170,11 +176,17 @@ export function Judgment({ g, beside }: { g: Figure; beside?: Figure }) {
         <b>今读</b>
         {text.meaning}
       </p>
-      <div className="yiExplain yiOriginal">
-        <Yearning />
-        <div>
-          <Both text={figureText(g).reading} />
-        </div>
+      <Yearn text={figureText(g).reading} />
+    </div>
+  );
+}
+/** What a figure or a line yearns for, always in both languages. */
+function Yearn({ text }: { text: Pair }) {
+  return (
+    <div className="yiExplain yiOriginal">
+      <Yearning />
+      <div>
+        <Both text={text} />
       </div>
     </div>
   );
@@ -182,12 +194,10 @@ export function Judgment({ g, beside }: { g: Figure; beside?: Figure }) {
 export function Verse({
   g,
   index,
-  includeEnglish = false,
   change,
 }: {
   g: Figure;
   index: number;
-  includeEnglish?: boolean;
   // A line that changes in this cast. The original also says from which kind.
   change?: "here" | "original";
 }) {
@@ -198,7 +208,7 @@ export function Verse({
         {g.name} · {verseName(g, index)}
         {change && (
           <b>
-            {change === "original" && ((g.bits >> index) & 1 ? "○ " : "× ")}
+            {change === "original" && <Mark yang={!!((g.bits >> index) & 1)} />}
             <Label zh="变爻" en="Changing" />
           </b>
         )}
@@ -215,12 +225,7 @@ export function Verse({
         <b>白话</b>
         {text.notes[index]}
       </p>
-      {includeEnglish && (
-        <p className="yiExplain yiOriginal" lang="en">
-          <Yearning />
-          {g.notes[index]}
-        </p>
-      )}
+      <Yearn text={lineText(g, index)} />
       <Place g={g} index={index} />
     </div>
   );
@@ -273,7 +278,6 @@ export function SixLines({
           key={v}
           index={i}
           g={g}
-          includeEnglish
           change={
             changes.includes(i) ? (original ? "original" : "here") : undefined
           }

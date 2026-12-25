@@ -360,7 +360,17 @@ test("Every English reading has its Chinese text, and none is left in English", 
   for (const [a, text] of Object.entries(principles))
     for (const key of ["title", "essay", "turn"])
       (check(chinese.principles[a][key], text[key]), count++);
-  assert.equal(count, 64 * 4 + 128 * 4 + 24);
+  for (const [i, g] of book.entries()) {
+    const { notes } = chinese.figures[i];
+    assert.equal(notes.length, g.verses.length);
+    for (const [k, note] of notes.entries()) {
+      (check(note, g.notes[k]), count++);
+      // A Yearning says what the line wants. The 白话 above it already explains the line.
+      for (let j = 0; j + 8 <= note.length; j++)
+        assert.ok(!wings[i].notes[k].includes(note.slice(j, j + 8)), note);
+    }
+  }
+  assert.equal(count, 64 * 4 + 128 * 4 + 24 + 386);
   assert.equal(seen.size, count);
 });
 

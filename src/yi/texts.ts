@@ -13,6 +13,8 @@ const figures = chinese.figures as {
   reading: string;
   meaning: string;
   question: string;
+  // One Yearning for each line text, from the bottom up.
+  notes: string[];
   aspects: Partial<Record<Aspect, Reading>>;
 }[];
 
@@ -26,6 +28,11 @@ export function figureText(g: Figure) {
     question: { zh: zh.question, en: g.question },
   } satisfies Record<string, Pair>;
 }
+
+export const lineText = (g: Figure, index: number): Pair => ({
+  zh: figures[g.number - 1].notes[index],
+  en: g.notes[index],
+});
 
 const pairs = <T extends string>(
   keys: readonly T[],

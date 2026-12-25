@@ -36,7 +36,7 @@ import {
   Verse,
 } from "./yi/Cards";
 import { Both, Label, MothEdge } from "./yi/Bilingual";
-import { Diagram } from "./yi/Diagram";
+import { Diagram, Mark } from "./yi/Diagram";
 import { Origin, Prompt } from "./yi/ReadingGuide";
 import { figures, places, roles } from "./yi/prompts";
 import type { Aspect } from "./yi/aspects";
@@ -234,7 +234,7 @@ function Casting({
               >
                 <span>{i + 1}</span>
                 <i className={!v ? "emptyLine" : v % 2 ? "yang" : "yin"} />
-                <b>{v === 6 ? "×" : v === 9 ? "○" : ""}</b>
+                <b>{v && moving(v) ? <Mark yang={v === 9} /> : null}</b>
                 <small>
                   {v ? (
                     <>
@@ -254,7 +254,8 @@ function Casting({
             <Label zh="撤回" en="Undo" />
           </button>
           <small>
-            ○ × <Label zh="为变爻" en="mark a changing line" />
+            <Mark yang /> <Mark yang={false} />{" "}
+            <Label zh="为变爻" en="mark a changing line" />
           </small>
         </div>
         <details>

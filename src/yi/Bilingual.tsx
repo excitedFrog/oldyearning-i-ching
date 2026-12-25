@@ -30,7 +30,7 @@ export function MothEdge() {
         />
         <feDisplacementMap
           in="SourceGraphic"
-          scale="1.4"
+          scale="1"
           xChannelSelector="R"
           yChannelSelector="G"
           colorInterpolationFilters="sRGB"

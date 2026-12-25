@@ -12,7 +12,7 @@ It is made for reflection and entertainment. It predicts nothing.
 
 - Casts with the browser's random number generator, or takes throws you make with your own coins.
 - Shows the original, changed, nuclear, opposite and reversed figures, follows each changing line into all five, and says which passage applies to your cast.
-- Prints the received Chinese text of the judgment, 彖傳, 大象, line texts and 小象, with a modern Chinese note and an English reflection.
+- Prints the received Chinese text of the judgment, 彖傳, 大象, line texts and 小象, each with a modern Chinese note, and gives every figure and line a 渴慕 Yearning in Chinese and English.
 - Compares the principles of two figures by what their relation asks.
 - Draws the 纳甲 six-line chart from the date and hour of your first throw, in your own time zone.
 

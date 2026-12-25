@@ -229,12 +229,25 @@ html[data-mantine-color-scheme="dark"] {
   background: var(--subtle);
   border-radius: 4px;
 }
-.lineRecord b {
+/* Both marks for changing lines fill the same square. */
+.yiMark {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  vertical-align: -0.15em;
+}
+.lineRecord .yiMark,
+.linesPanel small .yiMark,
+.diagram .yiMark {
   color: var(--change);
 }
 .lineRecord b {
-  font-size: 18px;
-  text-align: center;
+  display: grid;
+  place-items: center;
 }
 .lineRecord i,
 .diagram i {
@@ -284,36 +297,40 @@ html[data-mantine-color-scheme="dark"] {
   line-height: 1.55;
   color: var(--muted);
 }
+/* A line sits in a band, and bands stay apart, so changing neighbors never run together. */
 .diagram {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
+  --bar: 5px;
+  --band: 8px;
+  --apart: 1px;
+  display: grid;
+  gap: var(--apart);
   width: 62px;
   flex: none;
 }
 .diagram > span {
   position: relative;
-  display: block;
+  display: grid;
+  align-items: center;
+  height: var(--band);
 }
-/* The band fills half the gap on each side, so neighbors join into one block. */
 .diagram .changing {
-  box-shadow:
-    0 0 0 2px var(--changebg),
-    -4px 0 0 2px var(--changebg),
-    4px 0 0 2px var(--changebg);
-}
-.diagram b {
-  position: absolute;
-  left: calc(100% + 11px);
-  top: 50%;
-  transform: translateY(-50%);
-  font:
-    700 13px/1 "DM Sans",
-    sans-serif;
-  color: var(--change);
+  margin-inline: -6px;
+  padding-inline: 6px;
+  border-radius: 2px;
 }
 .diagram i {
-  height: 5px;
+  height: var(--bar);
+}
+/* Smaller than a band, so the marks of neighboring lines cannot touch. */
+.diagram .yiMark {
+  position: absolute;
+  left: calc(100% + 5px);
+  width: calc(var(--band) - 1px);
+  height: calc(var(--band) - 1px);
+}
+.forms .diagram {
+  --band: 10px;
+  --apart: 2px;
 }
 .asked {
   overflow-wrap: anywhere;
@@ -880,11 +897,8 @@ html[data-mantine-color-scheme="dark"] {
     overflow-wrap: anywhere;
   }
   .forms .diagram {
+    --bar: 4px;
     width: 45px;
-    gap: 3px;
-  }
-  .forms i {
-    height: 4px;
   }
   .castingNote {
     font-size: 13px;
@@ -900,6 +914,10 @@ html[data-mantine-color-scheme="dark"] {
   }
 }
 @media (max-width: 360px) {
+  /* Leaves room for the marks inside the narrow tile. */
+  .formCard:nth-of-type(-n + 2) .diagram {
+    width: 62px;
+  }
   .castSurface,
   .linesPanel {
     padding: 13px;
@@ -926,11 +944,9 @@ html[data-mantine-color-scheme="dark"] {
   gap: 10px;
 }
 .captionLine .diagram {
+  --bar: 3px;
+  --band: 4.5px;
   width: 38px;
-  gap: 2.5px;
-}
-.captionLine .diagram i {
-  height: 3px;
 }
 .castSurface .question input {
   font-size: 16px;
@@ -1333,6 +1349,12 @@ html[data-mantine-color-scheme="dark"] {
   color: var(--panel);
   background: var(--change);
 }
+.verse .overline .yiMark {
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  vertical-align: -0.05em;
+}
 .verse[data-changing] {
   margin: 8px 0;
   padding: 12px 14px 8px;
@@ -1344,7 +1366,7 @@ html[data-mantine-color-scheme="dark"] {
 .verse[data-changing] .overline {
   color: var(--ink);
 }
-.interpretation .verse[data-changing] :is(p > b, summary) {
+.interpretation .verse[data-changing] :is(p > b, .yiOriginal > b, summary) {
   color: var(--ink);
 }
 .passage > h3 {
@@ -1427,11 +1449,9 @@ html[data-mantine-color-scheme="dark"] {
   text-align: left;
 }
 .yiLookup .diagram {
+  --bar: 3px;
+  --band: 4.5px;
   width: 30px;
-  gap: 2.5px;
-}
-.yiLookup .diagram i {
-  height: 3px;
 }
 .yiLookup b {
   font: 600 17px/1.2 var(--serif);
@@ -1456,11 +1476,8 @@ html[data-mantine-color-scheme="dark"] {
   color: var(--muted);
 }
 .pastFigures .diagram {
+  --bar: 3.5px;
   width: 40px;
-  gap: 3px;
-}
-.pastFigures .diagram i {
-  height: 3.5px;
 }
 .yiCredit {
   display: flex;
@@ -1673,6 +1690,10 @@ p:is(.yiMyth, .voice)[lang="en"],
   }
   .interpretation :is(.yiCanon, .yiCommentary, .yiExplain) > b {
     display: block;
+  }
+  /* The label stands above its text here, so one row is enough. */
+  .yiOriginal > b span {
+    display: inline;
   }
   .yiLookup {
     border-spacing: 1px;
