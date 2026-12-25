@@ -6,7 +6,7 @@ import chinese from "./zh.json";
 import type { Pair } from "./prompts";
 
 /* The English originals sit in plates, zhouyi, aspects and principles. zh.json holds
-   their Chinese translations in the same order. */
+   their Chinese counterparts in the same order. */
 type Reading = { title: string; essay: string; question: string; turn: string };
 const figures = chinese.figures as {
   prose: string;

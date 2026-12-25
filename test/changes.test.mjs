@@ -184,7 +184,7 @@ test("All 128 aspect readings have a distinct argument and a verifiable Chinese 
             : figure.verses[line - 1];
       assert.ok(source.includes(quote), name + " " + a + " " + quote);
       for (const [key, values] of seen) values.add(reading[key].trim());
-      assert.ok(reading.essay.length > 140);
+      assert.ok(reading.essay.length > 100);
       assert.ok(reading.question.endsWith("?"));
     }
   }

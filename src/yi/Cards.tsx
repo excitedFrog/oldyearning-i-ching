@@ -12,7 +12,7 @@ import { Empty, IconButton } from "../kit";
 import { book, trigrams, verseName, type Figure } from "./changes";
 import wings from "./wings.json";
 import { Place, Sources } from "./ReadingGuide";
-import { Both, Label } from "./Bilingual";
+import { Both, Label, Yearning } from "./Bilingual";
 import { aspectNames, aspectText, figureText, principleText } from "./texts";
 import { Diagram } from "./Diagram";
 import { contrasts, identical } from "./prompts";
@@ -171,9 +171,7 @@ export function Judgment({ g, beside }: { g: Figure; beside?: Figure }) {
         {text.meaning}
       </p>
       <div className="yiExplain yiOriginal">
-        <b>
-          <Label zh="渴慕" en="Yearning" />
-        </b>
+        <Yearning />
         <div>
           <Both text={figureText(g).reading} />
         </div>
@@ -219,9 +217,7 @@ export function Verse({
       </p>
       {includeEnglish && (
         <p className="yiExplain yiOriginal" lang="en">
-          <b>
-            <Label zh="渴慕" en="Yearning" />
-          </b>
+          <Yearning />
           {g.notes[index]}
         </p>
       )}

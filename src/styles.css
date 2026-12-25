@@ -414,6 +414,13 @@ main {
   text-align: right;
   font-weight: 600;
 }
+/* DM Sans has no tabular figures, so font-variant-numeric cannot align its digits. */
+.digits i {
+  display: inline-block;
+  width: 0.66em;
+  font-style: normal;
+  text-align: center;
+}
 .good {
   color: var(--mint);
 }

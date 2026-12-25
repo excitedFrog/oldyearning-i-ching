@@ -476,6 +476,9 @@ html[data-mantine-color-scheme="dark"] {
     padding-inline: 2px;
   }
 }
+.mothEdge {
+  position: absolute;
+}
 .yiOriginal > b span {
   display: block;
 }

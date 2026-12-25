@@ -35,7 +35,7 @@ import {
   SixLines,
   Verse,
 } from "./yi/Cards";
-import { Both, Label } from "./yi/Bilingual";
+import { Both, Label, MothEdge } from "./yi/Bilingual";
 import { Diagram } from "./yi/Diagram";
 import { Origin, Prompt } from "./yi/ReadingGuide";
 import { figures, places, roles } from "./yi/prompts";
@@ -691,6 +691,7 @@ export default function Oracle({
     section === 0 && result ? read(throws.map((t) => t.value)) : null;
   return (
     <section className="oracle" ref={root}>
+      <MothEdge />
       <div className="oracleHead">
         <h1>
           <span lang="zh-Hans">易经</span> I Ching
