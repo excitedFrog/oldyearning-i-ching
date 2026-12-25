@@ -1,0 +1,1710 @@
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 200 900;
+  src: url("@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2")
+    format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 200 900;
+  src: url("@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-italic.woff2")
+    format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 400 800;
+  src: url("@fontsource-variable/eb-garamond/files/eb-garamond-latin-wght-italic.woff2")
+    format("woff2");
+  font-display: swap;
+}
+/* Changing lines: a strong ink on its own band, in both themes. */
+:root {
+  /* Reading text. The Latin letters inside Noto Serif CJK are the same design. */
+  --text:
+    "Source Serif 4", "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", STSong,
+    SimSun, serif;
+  --soft: #3f514b;
+  --change: #cf2f16;
+  --changebg: #fbdccf;
+}
+html[data-mantine-color-scheme="dark"] {
+  --soft: #d3ddd4;
+  --change: #ff8e6b;
+  --changebg: #5a2c20;
+}
+.oracle {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  min-width: 0;
+}
+.oracleHead {
+  display: flex;
+  align-items: center;
+  gap: 8px 14px;
+  flex-wrap: wrap;
+}
+.oracleHead h1 {
+  margin-right: auto;
+}
+.oracleHead h1 small {
+  margin-left: 0.6em;
+  font: 500 0.46em/1.2 var(--serif);
+  letter-spacing: 0;
+}
+
+.oracleHead .tabs button {
+  flex: auto;
+  min-height: 44px;
+  padding-inline: 11px;
+  gap: 6px;
+}
+@media (max-width: 930px) {
+  .oracleHead .tabs svg {
+    display: none;
+  }
+}
+.oracleHead .reset {
+  padding-inline: 9px;
+}
+.altar,
+.reading,
+.openCard {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: var(--gap);
+  align-items: stretch;
+}
+.altar > *,
+.reading > *,
+.openCard > * {
+  min-width: 0;
+}
+.castSurface,
+.linesPanel {
+  padding: clamp(22px, 2.5vw, 40px);
+  display: flex;
+  flex-direction: column;
+}
+.castSurface {
+  align-items: center;
+  background: #e4e8df;
+  justify-content: center;
+  text-align: center;
+  isolation: isolate;
+}
+.overline {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 650;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+.castSurface h2 {
+  font-size: clamp(29px, 2.6vw, 45px);
+  font-weight: 510;
+  margin: 12px 0 14px;
+}
+.castSurface .question {
+  display: block;
+  width: min(100%, 500px);
+}
+.castSurface input:not([type="checkbox"]) {
+  margin: 0;
+  background: #fffef9b8;
+  text-align: center;
+  border-color: #bfc9bc;
+}
+.castSurface small {
+  margin: 8px 0;
+  max-width: 440px;
+}
+.coins {
+  display: flex;
+  width: min(100%, 430px);
+  justify-content: space-around;
+  align-items: center;
+  gap: 5%;
+  padding-block: clamp(19px, 4.4vh, 48px) 13px;
+}
+.coins.manualSum {
+  font: 500 clamp(62px, 9vw, 88px)/1.2 var(--serif);
+}
+.coins svg {
+  width: 29%;
+  --coin: #fbf5df;
+  color: #29423d;
+  filter: drop-shadow(0 2px 0 #28484260);
+}
+.coins .openCoin {
+  --coin: #26413e;
+  color: #fff7dd;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .coins svg {
+    animation: toss 0.38s ease-out;
+  }
+  .coins svg:nth-child(2) {
+    animation-duration: 0.46s;
+  }
+  .coins svg:nth-child(3) {
+    animation-duration: 0.54s;
+  }
+  @keyframes toss {
+    0% {
+      transform: translateY(0);
+    }
+    35% {
+      transform: translateY(-14px) rotateX(90deg);
+    }
+    100% {
+      transform: rotateX(360deg);
+    }
+  }
+}
+.throwResult {
+  min-height: 48px;
+  font-size: 16px;
+  display: grid;
+  align-items: center;
+  margin-bottom: 7px;
+}
+.castSurface > .primary {
+  width: min(100%, 320px);
+  font-size: 18px;
+  min-height: 54px;
+}
+.castLinks {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+.manual {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+  width: min(100%, 530px);
+}
+.manual .secondary {
+  font-size: 13px;
+  font-weight: 540;
+  flex-direction: column;
+  text-align: center;
+  gap: 0;
+  padding: 7px 4px;
+  background: var(--panel);
+  line-height: 1.35;
+}
+.manual b {
+  font: 600 24px var(--serif);
+}
+.linesPanel h2 {
+  font-size: 28px;
+  font-weight: 550;
+}
+.lineRecord {
+  display: grid;
+  flex: 1;
+  min-height: 300px;
+  gap: 3px;
+  padding-block: 12px;
+}
+.lineRecord > div {
+  display: grid;
+  grid-template-columns: 18px minmax(52px, 1fr) 19px 158px;
+  align-items: center;
+  gap: 13px;
+  padding: 5px 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.lineRecord .nextLine {
+  background: var(--subtle);
+  border-radius: 4px;
+}
+.lineRecord b {
+  color: var(--change);
+}
+.lineRecord b {
+  font-size: 18px;
+  text-align: center;
+}
+.lineRecord i,
+.diagram i {
+  display: block;
+  width: 100%;
+  height: 9px;
+  background-color: var(--ink);
+}
+.lineRecord i.emptyLine {
+  height: 1px;
+  background: var(--line);
+}
+.lineRecord .changing,
+.diagram .changing {
+  background: var(--changebg);
+}
+.lineRecord .changing {
+  border-radius: 4px;
+}
+.lineRecord .changing i,
+.diagram .changing i {
+  background-color: var(--change);
+}
+.lineRecord i.yin,
+.diagram i.yin {
+  mask-image: linear-gradient(
+    to right,
+    black 43%,
+    transparent 43%,
+    transparent 57%,
+    black 57%
+  );
+}
+.castingNote {
+  text-align: center;
+}
+.linesPanel details {
+  border-top: 1px solid var(--line);
+  border-bottom: 0;
+}
+.linesPanel summary {
+  padding-bottom: 0;
+}
+.linesPanel p,
+.method p {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.diagram {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 62px;
+  flex: none;
+}
+.diagram > span {
+  position: relative;
+  display: block;
+}
+/* The band fills half the gap on each side, so neighbors join into one block. */
+.diagram .changing {
+  box-shadow:
+    0 0 0 2px var(--changebg),
+    -4px 0 0 2px var(--changebg),
+    4px 0 0 2px var(--changebg);
+}
+.diagram b {
+  position: absolute;
+  left: calc(100% + 11px);
+  top: 50%;
+  transform: translateY(-50%);
+  font:
+    700 13px/1 "DM Sans",
+    sans-serif;
+  color: var(--change);
+}
+.diagram i {
+  height: 5px;
+}
+.asked {
+  overflow-wrap: anywhere;
+  font: italic 450 clamp(22px, 2vw, 32px)/1.3 var(--serif);
+}
+.castTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 16px;
+  margin-bottom: calc(-0.5 * var(--gap));
+}
+.castTop .textBtn {
+  min-height: 36px;
+  font-size: 15px;
+}
+.forms {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.3fr) 74px minmax(0, 1.3fr)
+    repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.formArrow small span {
+  display: block;
+}
+.formArrow {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 4px;
+  color: var(--change);
+  text-align: center;
+}
+.formArrow small {
+  font-size: 13px;
+  line-height: 1.25;
+}
+.formCard:nth-of-type(3) {
+  margin-left: 12px;
+}
+.formCard {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 14px 8px;
+  gap: 12px;
+  justify-content: flex-start;
+}
+.formCard[aria-pressed="true"] {
+  background: #e2e8df;
+  border-color: var(--accent);
+  box-shadow: inset 0 -3px var(--accent);
+}
+.formCard > span:first-child {
+  font-size: 14px;
+  color: var(--muted);
+}
+.formCard:nth-of-type(-n + 2) .diagram {
+  width: 84px;
+}
+.formCard strong {
+  font: 550 clamp(18px, 1.4vw, 23px)/1.1 var(--serif);
+}
+.reading,
+.openCard {
+  grid-template-columns: minmax(270px, 0.85fr) minmax(0, 1.65fr);
+  align-items: start;
+}
+.reading > div:first-child {
+  max-width: 490px;
+}
+.interpretation {
+  padding: var(--padding);
+  font-size: 17px;
+  line-height: 1.56;
+}
+.interpretation p,
+.principles p {
+  max-width: 47rem;
+}
+.interpretation h2,
+.principles h2 {
+  font-size: clamp(27px, 2.2vw, 36px);
+  font-weight: 550;
+}
+.guideText > h2,
+.pastLines small {
+  word-break: keep-all;
+  text-wrap: balance;
+}
+.guideText > p,
+.judgment p,
+.principles p {
+  margin: 8px 0 14px;
+}
+.verse,
+.judgment {
+  padding: 10px 0 14px;
+}
+.judgment + .judgment,
+.verse + .judgment {
+  border-top: 1px solid var(--line);
+}
+.verse + .verse {
+  border-top: 1px solid var(--line);
+}
+.najia {
+  font-size: 15px;
+  min-width: 0;
+}
+.najia p {
+  margin: 6px 0;
+}
+.najia h4 {
+  margin: 14px 0 4px;
+  font-size: 15px;
+}
+.najia ol {
+  margin: 0;
+  padding-left: 1.4em;
+  line-height: 1.65;
+}
+.najia li + li {
+  margin-top: 4px;
+}
+.scrollTable {
+  overflow: auto;
+  margin: 12px 0;
+  max-width: 100%;
+}
+.najia table {
+  border-collapse: collapse;
+  font-size: 14px;
+  width: 100%;
+  text-align: left;
+  white-space: nowrap;
+}
+.najia th,
+.najia td {
+  padding: 8px 9px;
+  border-bottom: 1px solid var(--line);
+}
+.najia th {
+  color: var(--muted);
+  font-weight: 560;
+}
+.najia td {
+  font-family: "DM Sans", "Noto Sans CJK SC", sans-serif;
+}
+@media (max-width: 450px) {
+  .najia table {
+    white-space: normal;
+    word-break: keep-all;
+    font-size: 13px;
+  }
+  .najia th,
+  .najia td {
+    padding-inline: 2px;
+  }
+}
+.yiOriginal > b span {
+  display: block;
+}
+.interpretation .yiPart {
+  margin-bottom: 14px;
+  font-size: clamp(24px, 1.9vw, 29px);
+}
+.judgment h3 {
+  font: 600 clamp(20px, 1.6vw, 24px)/1.3 var(--serif);
+}
+
+.yiTurn {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 5px;
+  align-items: start;
+  margin-block: 10px;
+}
+.yiTurn .token {
+  padding-top: 3px;
+}
+.yiTurn :is(p, div) {
+  padding: 0;
+  margin: 0;
+}
+.yiTurn > div > div + div {
+  margin-top: 12px;
+}
+.yiTurn b {
+  font-size: 14px;
+  color: var(--accent);
+}
+.yiAspect summary {
+  line-height: 1.4;
+}
+.yiAspectTitle {
+  color: var(--ink);
+  font: 560 21px/1.16 var(--serif);
+  vertical-align: middle;
+}
+.yiAspect summary .token {
+  min-width: 91px;
+  margin-right: 6px;
+}
+.yiAnchor {
+  display: block;
+  font: 500 17px/1.55 var(--serif);
+  color: var(--ink);
+  margin-top: 8px;
+}
+.yiAspect .yiAnchor {
+  margin: 0 0 14px;
+  padding: 0;
+}
+.yiAnchor small {
+  display: inline-block;
+  margin-right: 12px;
+  font-size: 14px;
+  color: var(--accent);
+}
+.method {
+  padding: 0 var(--padding);
+}
+.principles {
+  max-width: 940px;
+  margin-inline: auto;
+  line-height: 1.65;
+  font-size: 17px;
+}
+.principles .essays {
+  margin-top: 30px;
+}
+
+.essay summary .token {
+  min-width: 120px;
+}
+.essays summary {
+  line-height: 1.35;
+}
+.essay > p {
+  padding-block: 6px 16px;
+}
+.essay .yiCompare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding-block: 0 20px;
+}
+.yiCompare section {
+  padding: clamp(14px, 1.5vw, 21px);
+  border-radius: var(--radius);
+  background: var(--subtle);
+  font-size: 16px;
+}
+.yiCompare .yiAspectTitle {
+  margin: 17px 0 0;
+  font-size: 24px;
+}
+.yiCompare .yiAnchor {
+  margin: 9px 0 12px;
+}
+.yiPick {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+}
+.yiPick img.plate {
+  width: 52px;
+  height: 52px;
+  border-radius: 4px;
+}
+.yiPick select {
+  width: 100%;
+  margin: 0;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 590;
+  text-overflow: ellipsis;
+}
+@media (max-width: 740px) {
+  .essay .yiCompare {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 540px) {
+  .yiAspectTitle {
+    display: block;
+    margin-top: 5px;
+  }
+  .yiTurn {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.bookTools {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.bookTools .search {
+  width: min(400px, 100%);
+}
+.bookTools select,
+.bookTools input:not([type="checkbox"]) {
+  background: var(--panel);
+}
+.bookTools select {
+  width: 236px;
+}
+.bookTools .muted {
+  margin-left: auto;
+  font-size: 15px;
+}
+.library {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--gap);
+}
+.library button {
+  min-width: 0;
+  display: flex;
+  align-items: stretch;
+}
+.illustration {
+  overflow: hidden;
+  width: 100%;
+  margin: 0;
+  background: #fffaf0;
+  color: #223430;
+}
+.plate {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.illustration figcaption {
+  padding: 17px 19px 20px;
+}
+.cardCaption {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: flex-start;
+}
+.cardCaption span {
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  font-weight: 590;
+  color: var(--muted);
+}
+.cardCaption strong {
+  font: 570 clamp(23px, 1.9vw, 32px)/1.03 var(--serif);
+}
+.aspects {
+  display: flex;
+  align-items: center;
+  gap: 6px 12px;
+  flex-wrap: wrap;
+}
+.illustration .aspects {
+  margin: 13px 0 11px;
+}
+.token {
+  font:
+    600 14px "DM Sans",
+    sans-serif;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  line-height: 1.35;
+  vertical-align: middle;
+}
+.token img {
+  width: 19px;
+  height: 19px;
+  border-radius: 3px;
+}
+.library .token {
+  font-size: 13px;
+}
+.library .aspects {
+  gap: 6px 8px;
+}
+.library .token img {
+  width: 17px;
+  height: 17px;
+}
+.openCard {
+  grid-template-columns: 1fr 1.3fr;
+}
+.openCard .interpretation {
+  padding: 0px 7px 15px;
+  font-size: 16px;
+}
+.trigrams {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+  color: var(--muted);
+}
+@media (hover: hover) {
+  .formCard:hover,
+  .library button:hover .illustration {
+    border-color: var(--accent);
+    box-shadow: 0 5px 13px #1e372926;
+  }
+}
+@media (max-width: 1150px) {
+  .library {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .oracleHead {
+    gap: 12px;
+  }
+  .lineRecord > div {
+    padding-inline: 6px;
+    gap: 8px;
+  }
+}
+@media (max-width: 930px) {
+  .formCard {
+    padding: 13px 4px;
+  }
+  .formCard > span:first-child {
+    font-size: 13px;
+  }
+  .forms {
+    gap: 6px;
+  }
+  .altar {
+    grid-template-columns: 1fr 1fr;
+  }
+  .castLinks {
+    font-size: 14px;
+    gap: 12px;
+  }
+  .oracleHead .tabs button {
+    min-width: 96px;
+  }
+  .library {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .reading {
+    grid-template-columns: minmax(230px, 0.8fr) minmax(0, 1.2fr);
+  }
+  .bookTools .search {
+    width: 48%;
+  }
+  .manual {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .lineRecord > div {
+    grid-template-columns: 14px 1fr 15px 138px;
+  }
+}
+@media (max-width: 740px) {
+  .altar,
+  .openCard,
+  .reading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .openCard > div:first-child,
+  .reading > div:first-child {
+    width: min(100%, 420px);
+    margin: auto;
+  }
+  .forms {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .formCard {
+    grid-column: span 4;
+    padding: 12px 4px;
+    gap: 10px;
+  }
+  .formCard:nth-of-type(-n + 2) {
+    grid-column: span 5;
+  }
+  .formArrow {
+    grid-column: span 2;
+  }
+  .formCard strong {
+    font-size: 16px;
+  }
+  .oracleHead {
+    gap: 8px;
+  }
+  .oracleHead .tabs {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .oracleHead .tabs button {
+    min-width: 0;
+  }
+  .linesPanel,
+  .castSurface {
+    padding: 18px;
+  }
+  .coins {
+    max-width: 310px;
+    padding-block: 15px 6px;
+  }
+  .castSurface h2 {
+    margin: 6px 0 10px;
+  }
+  .castSurface small {
+    font-size: 13px;
+  }
+  .lineRecord {
+    min-height: 222px;
+  }
+  .manual {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .bookTools {
+    gap: 8px;
+  }
+  .bookTools .search {
+    width: 100%;
+  }
+  .bookTools select {
+    width: min(70%, 230px);
+  }
+  .lineRecord > div {
+    grid-template-columns: 17px 1fr 17px 146px;
+  }
+  .castLinks {
+    gap: 18px;
+  }
+  .illustration figcaption {
+    padding: 14px;
+  }
+  .interpretation {
+    font-size: 16px;
+  }
+  .overline {
+    font-size: 12px;
+  }
+}
+@media (max-width: 540px) {
+  .library {
+    grid-template-columns: 1fr;
+  }
+  .library .illustration {
+    display: block;
+    text-align: left;
+  }
+  .library .cardCaption strong {
+    font-size: 26px;
+  }
+  .formCard strong {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+  }
+  .forms .diagram {
+    width: 45px;
+    gap: 3px;
+  }
+  .forms i {
+    height: 4px;
+  }
+  .castingNote {
+    font-size: 13px;
+  }
+  .openCard .interpretation {
+    padding: 0;
+  }
+  .manual .secondary {
+    font-size: 12px;
+  }
+  .oracleHead .tabs button {
+    font-size: 14px;
+  }
+}
+@media (max-width: 360px) {
+  .castSurface,
+  .linesPanel {
+    padding: 13px;
+  }
+  .formCard > span:first-child {
+    font-size: 12px;
+  }
+  .coins {
+    width: 90%;
+  }
+  .manual {
+    grid-template-columns: 1fr 1fr;
+  }
+  .castLinks {
+    gap: 13px;
+    font-size: 13px;
+  }
+}
+
+.captionLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.captionLine .diagram {
+  width: 38px;
+  gap: 2.5px;
+}
+.captionLine .diagram i {
+  height: 3px;
+}
+.castSurface .question input {
+  font-size: 16px;
+}
+@media (min-width: 930px) and (max-height: 800px) {
+  .castSurface,
+  .linesPanel {
+    padding-block: 22px;
+  }
+  .coins {
+    padding-block: 18px 10px;
+    max-width: 365px;
+  }
+  .castSurface h2 {
+    margin-block: 6px 11px;
+  }
+  .throwResult {
+    min-height: 40px;
+  }
+  .castingNote {
+    padding-bottom: 10px;
+  }
+}
+@media (max-width: 740px) {
+  .oracleHead .reset {
+    min-height: 40px;
+  }
+  .openCard .captionLine .diagram {
+    display: none;
+  }
+}
+
+.castHistory {
+  padding: 12px var(--padding) 0;
+}
+.pastHead,
+.pastHead h2,
+.pastCast,
+.pastDelete {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pastHead {
+  min-height: 78px;
+  flex-wrap: wrap;
+  padding: 14px 0;
+}
+.pastHead h2 {
+  font-weight: 550;
+}
+.pastHead .pastDelete {
+  margin-left: auto;
+}
+.pastCopies {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 20px;
+  padding-bottom: 8px;
+}
+.pastCopies input[type="file"] {
+  display: none;
+}
+.pastCast,
+.pastBlank {
+  border-top: 1px solid var(--line);
+}
+.pastCast {
+  padding: 10px 0;
+}
+.pastOpen {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) minmax(150px, auto) 23px;
+  gap: clamp(10px, 1.6vw, 28px);
+  padding: 6px;
+  align-items: center;
+}
+.pastOpen:hover {
+  background: var(--subtle);
+}
+.pastArt {
+  width: 64px;
+  display: block;
+}
+.pastArt img.plate {
+  display: block;
+  width: 100%;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+.pastTitle,
+.pastLines {
+  display: flex;
+  gap: 3px;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.pastTitle strong,
+.pastTitle > span.castNames,
+.pastQuestion {
+  font: 540 clamp(21px, 1.7vw, 28px)/1.2 var(--serif);
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.pastTitle strong {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.pastTitle > span {
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 560;
+}
+.pastLines {
+  min-width: 165px;
+  color: var(--muted);
+  font-size: 15px;
+}
+.pastDelete {
+  padding: 5px 12px;
+  color: var(--bad);
+  font-weight: 590;
+  font-size: 14px;
+  gap: 6px;
+}
+.pastDelete:hover {
+  background: var(--badbg);
+}
+.pastBlank {
+  padding: clamp(54px, 13vh, 160px) 10px;
+  text-align: center;
+}
+.pastBlank h3 {
+  font-size: 28px;
+  font-weight: 520;
+  margin-bottom: 7px;
+}
+.pastBlank p {
+  color: var(--muted);
+}
+@media (min-width: 931px) {
+  main[data-layout="Auto"]:has(.castHistory) {
+    height: calc(100dvh - var(--top-size) - 2 * var(--edge) - 2px);
+  }
+  main[data-layout="Auto"] .oracle:has(.castHistory),
+  main[data-layout="Auto"] .castHistory {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .pastEntries {
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+  .pastHead {
+    min-height: 66px;
+    padding-block: 9px;
+  }
+  .pastCast {
+    padding-block: 7px;
+  }
+}
+@media (max-width: 900px) {
+  .oracleHead .tabs:has(button:nth-child(4)) button {
+    padding-inline: 10px;
+  }
+  .pastLines {
+    display: none;
+  }
+  .pastOpen {
+    grid-template-columns: 55px minmax(0, 1fr) 20px;
+  }
+  .pastArt {
+    width: 55px;
+  }
+  .pastArt img.plate {
+    height: 72px;
+  }
+}
+@media (max-width: 660px) {
+  .oracleHead .tabs:has(button:nth-child(4)) {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+  }
+  .oracleHead .tabs button {
+    flex-direction: column;
+    gap: 0;
+    padding: 0 2px;
+    font-size: 14px;
+    line-height: 1.3;
+    text-align: center;
+  }
+  .oracleHead .tabs button [lang="en"] {
+    font-size: 11.5px;
+    font-weight: 520;
+  }
+  .castHistory {
+    padding-inline: 14px;
+  }
+  .pastHead {
+    gap: 3px 8px;
+  }
+  .pastHead h2 {
+    font-size: 21px;
+    gap: 6px;
+  }
+  .pastHead small {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .pastCast {
+    gap: 4px;
+    align-items: flex-start;
+  }
+  .pastOpen {
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 9px;
+    padding-inline: 0;
+  }
+  .pastArt {
+    width: 46px;
+  }
+  .pastArt img.plate {
+    height: 64px;
+  }
+  .pastOpen > svg,
+  .pastHead h2 svg {
+    display: none;
+  }
+  .pastTitle strong {
+    font-size: 19px;
+  }
+  .pastTitle small,
+  .pastTitle > span {
+    font-size: 12px;
+  }
+  .pastDelete {
+    padding: 5px;
+    gap: 4px;
+  }
+  .pastCast .pastDelete {
+    font-size: 12px;
+    flex-direction: column;
+  }
+}
+
+.yiAside {
+  display: grid;
+  gap: 12px;
+}
+.yiSide {
+  padding: 0 16px;
+}
+.yiSide summary {
+  min-height: 46px;
+  padding: 11px 0;
+  font-size: 15px;
+  font-weight: 560;
+}
+.yiSide :is(p, div) {
+  padding: 0;
+}
+.yiOrigin p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.yiOrigin p[lang="en"] {
+  margin-bottom: 11px;
+  color: var(--muted);
+}
+.yiSide > div {
+  padding-bottom: 14px;
+}
+.yiSide .yiSteps {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 6px 0 15px;
+  color: var(--muted);
+}
+/* One line per language. It stays under the page header while the texts scroll. */
+.yiPrompt {
+  position: sticky;
+  top: calc(var(--header, 0px) + 6px);
+  z-index: 3;
+  padding: 14px clamp(20px, 2.6vw, 40px);
+  container-type: inline-size;
+  border-left: 4px solid var(--accent);
+  /* Hide the text passing through the gap under the page header. */
+  box-shadow: 0 -7px 0 var(--bg);
+}
+.yiPrompt p {
+  margin: 0;
+  font: 580 clamp(14px, calc(215cqi / var(--chars)), 20px) / 1.5 var(--serif);
+}
+.yiPrompt p[lang="en"] {
+  font-weight: 480;
+  color: var(--muted);
+}
+/* The parts of a reading are separate sheets, with room between them. */
+.yiColumn {
+  display: grid;
+  gap: 18px;
+}
+.yiColumn .interpretation {
+  padding: 26px clamp(20px, 2.6vw, 40px) 24px;
+}
+/* The six lines run long, so their bar stays in reach until they are closed. */
+.yiSix {
+  --under: calc(var(--header, 0px) + var(--prompt, 0px) + 5px);
+  border-bottom: 0;
+  scroll-margin-top: var(--under);
+}
+.openCard .yiSix {
+  --under: 77px;
+}
+.yiSix > summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 50px;
+  padding: 6px 16px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--chip);
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 620;
+}
+.yiSix > summary::-webkit-details-marker {
+  display: none;
+}
+.yiSix[open] > summary {
+  position: sticky;
+  top: var(--under);
+  z-index: 2;
+  background: var(--btn);
+  border-color: var(--btn);
+  color: var(--btnink);
+}
+.yiSix > summary > svg,
+.yiFoldEnd svg {
+  flex: none;
+  transition: transform 0.16s;
+}
+.yiSix[open] > summary > svg,
+.yiFoldEnd svg {
+  transform: rotate(180deg);
+}
+.yiFold {
+  margin-left: auto;
+  font-size: 15px;
+  white-space: nowrap;
+}
+.yiFoldEnd {
+  width: 100%;
+  margin-top: 12px;
+  border: 1px solid var(--accent);
+  background: var(--chip);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+@media (hover: hover) {
+  .yiSix > summary:hover {
+    filter: brightness(0.96);
+  }
+}
+@media (max-width: 660px) {
+  .yiSix > summary {
+    padding: 6px 11px;
+    font-size: 15px;
+  }
+  .yiSix > summary > [lang="en"],
+  .yiFold [lang="en"] {
+    display: none;
+  }
+}
+.verse .overline b,
+.yiChangeTag {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 1px 9px;
+  border-radius: 20px;
+  font:
+    650 12.5px/1.6 "DM Sans",
+    sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--panel);
+  background: var(--change);
+}
+.verse[data-changing] {
+  margin: 8px 0;
+  padding: 12px 14px 8px;
+  border: 1px solid var(--change);
+  border-left-width: 6px;
+  border-radius: var(--radius);
+  background: var(--changebg);
+}
+.verse[data-changing] .overline {
+  color: var(--ink);
+}
+.interpretation .verse[data-changing] :is(p > b, summary) {
+  color: var(--ink);
+}
+.passage > h3 {
+  margin-bottom: 6px;
+}
+.openCard .reflection {
+  margin-top: 34px;
+}
+.passage > h3 {
+  font: 560 21px/1.25 var(--serif);
+}
+.oracle :is(h2, h3, summary, .formCard) [lang="en"],
+.cardTitle [lang="en"] {
+  margin-left: 0.2em;
+}
+.oracle :is(h2, h3) [lang="en"],
+.yiOrigin summary [lang="en"],
+.passage summary > [lang="en"] {
+  font-weight: 450;
+  color: var(--muted);
+}
+.passage summary {
+  font-size: 16px;
+  font-weight: 560;
+}
+.passage summary .token {
+  margin-left: 14px;
+}
+.yiSame p {
+  margin: 0 0 4px;
+}
+.yiStrip {
+  display: grid;
+  grid-template-columns: repeat(16, minmax(0, 1fr));
+  gap: 6px;
+  padding: 4px 0;
+}
+.yiStrip button {
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  font-size: 12px;
+  text-align: center;
+  color: var(--muted);
+}
+.yiStrip .plate {
+  border-radius: 3px;
+}
+.yiLookup {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 3px;
+  padding: 8px;
+  table-layout: fixed;
+  text-align: center;
+}
+.yiLookup th {
+  font-weight: 600;
+  padding: 4px 2px;
+}
+.yiLookup th span {
+  font-size: 17px;
+}
+.yiLookup :is(th, td) small {
+  display: block;
+  font-size: 12px;
+  font-weight: 450;
+  line-height: 1.35;
+}
+.yiLookup td button {
+  width: 100%;
+  min-height: 50px;
+  justify-content: center;
+  gap: 10px;
+  background: var(--subtle);
+}
+.yiLookup td button > span:last-child {
+  display: grid;
+  min-width: 2.1em;
+  text-align: left;
+}
+.yiLookup .diagram {
+  width: 30px;
+  gap: 2.5px;
+}
+.yiLookup .diagram i {
+  height: 3px;
+}
+.yiLookup b {
+  font: 600 17px/1.2 var(--serif);
+}
+.yiLookup [data-dim] {
+  opacity: 0.28;
+}
+.cardTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.cardTitle .iconBtn {
+  width: 40px;
+  min-width: 40px;
+  min-height: 40px;
+}
+.pastFigures {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: var(--muted);
+}
+.pastFigures .diagram {
+  width: 40px;
+  gap: 3px;
+}
+.pastFigures .diagram i {
+  height: 3.5px;
+}
+.yiCredit {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 4px auto 14px;
+  max-width: 780px;
+}
+.yiCredit img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+}
+.yiCredit small {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.yiCredit small > span {
+  display: block;
+}
+@media (hover: hover) {
+  .yiLookup td button:hover,
+  .yiStrip button:hover {
+    background: var(--chip);
+    color: var(--ink);
+  }
+}
+@media (max-width: 930px) {
+  .yiStrip {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  .formCard:nth-of-type(3) {
+    margin-left: 0;
+  }
+  .formArrow small {
+    font-size: 12px;
+  }
+}
+@media (min-width: 741px) and (max-width: 930px) {
+  .forms {
+    grid-template-columns:
+      minmax(0, 1.2fr) 46px minmax(0, 1.2fr)
+      repeat(3, minmax(0, 1fr));
+  }
+}
+.yiHint {
+  margin: 4px 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.yiHint p[lang="en"] {
+  color: var(--muted);
+}
+.linePlace summary {
+  min-height: 32px;
+  padding: 6px 0;
+  font-size: 14px;
+  color: var(--accent);
+}
+.linePlace {
+  border-top: 0;
+  margin-top: 6px;
+}
+/* A label column, so wrapped text lines up under itself. */
+/* The classic, its commentaries and the modern notes share one type style. Only the
+   judgment and line texts are bold. Labels take one column, so rows line up. */
+.interpretation :is(.yiCanon, .yiCommentary, .yiExplain) {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  align-items: baseline;
+  max-width: 47rem;
+  margin: 9px 0;
+  padding: 0;
+  font: 450 18px/1.7 var(--text);
+}
+.interpretation .yiCanon {
+  font-weight: 700;
+}
+.interpretation .yiOriginal div p {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+/* Traditional and simplified text place their punctuation the same way. */
+.interpretation [lang="zh-Hant"] {
+  font-feature-settings: "locl" 0;
+}
+.interpretation :is(.yiCanon, .yiCommentary, .yiExplain) > b {
+  font:
+    560 13px/1.5 "DM Sans",
+    sans-serif;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.interpretation .linePlace p[lang] {
+  margin-block: 8px;
+  font:
+    400 15px/1.85 "DM Sans",
+    sans-serif;
+}
+.interpretation .linePlace p[lang] {
+  font-size: 15px;
+  color: var(--muted);
+}
+.bookSources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 16px;
+  font-size: 13px;
+  padding-block: 6px;
+}
+.bookSources a:hover {
+  text-decoration: underline;
+}
+.castHistory > .yiHint {
+  margin-top: 0;
+  margin-bottom: 13px;
+}
+/* The reading cards also open inside a portal outside .oracle. */
+html[data-mantine-color-scheme="dark"] {
+  --aspect-lantern: var(--sand);
+  --aspect-forge: #ffac78;
+  --aspect-edge: #c4d47a;
+  --aspect-winter: #99cefa;
+  --aspect-heart: #f6afcc;
+  --aspect-grail: #ff8994;
+  --aspect-moth: var(--accent);
+  --aspect-knock: #cfadf4;
+}
+html[data-mantine-color-scheme="dark"] .illustration {
+  background: var(--panel);
+  color: var(--ink);
+}
+html[data-mantine-color-scheme="dark"] .formCard[aria-pressed="true"] {
+  background: var(--chip);
+}
+html[data-mantine-color-scheme="dark"] .castSurface {
+  background: var(--subtle);
+}
+html[data-mantine-color-scheme="dark"]
+  .castSurface
+  input:not([type="checkbox"]) {
+  background: var(--bg);
+  border-color: var(--muted);
+}
+html[data-mantine-color-scheme="dark"] .coins svg {
+  --coin: var(--sand);
+  color: var(--btnink);
+  filter: none;
+}
+html[data-mantine-color-scheme="dark"] .coins .openCoin {
+  --coin: var(--btnink);
+  color: var(--sand);
+}
+@media (max-width: 660px) {
+  .bookSources {
+    gap: 7px 11px;
+  }
+}
+
+/* One reading style for the mythic voice too. English is italic and one pixel smaller,
+   which looks the same size beside Chinese. Chinese has no italic and stays upright. */
+p:is(.yiMyth, .voice),
+.reflection blockquote p {
+  margin: 0;
+  font: 430 18px/1.7 var(--text);
+}
+p:is(.yiMyth, .voice)[lang="en"],
+.reflection blockquote p[lang="en"],
+.interpretation .yiOriginal p[lang="en"] {
+  margin-top: 5px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--soft);
+}
+p:is(.yiMyth, .voice)[lang="en"],
+.reflection blockquote p[lang="en"] {
+  font-style: italic;
+}
+/* Both kinds of question look alike: a rule beside them and a firmer Chinese line. */
+.reflection blockquote,
+.yiInterpretation .yiAsk {
+  margin: 20px 0 14px;
+  padding: 1px 0 1px 18px;
+  border-left: 3px solid var(--accent);
+}
+:is(.reflection blockquote, .yiAsk) p[lang="zh-Hans"] {
+  font-weight: 650;
+}
+@media (max-width: 740px) {
+  /* The question and passage come before the notes on how the figure is made. */
+  .reading > .yiAside {
+    display: contents;
+  }
+  .yiAside .illustration {
+    order: 1;
+  }
+  .reading > .yiColumn {
+    order: 2;
+  }
+  .yiAside .yiSide {
+    order: 3;
+  }
+  .yiAside .plate {
+    aspect-ratio: 16 / 9;
+  }
+  .interpretation :is(.yiCanon, .yiCommentary, .yiExplain) {
+    display: block;
+  }
+  .interpretation :is(.yiCanon, .yiCommentary, .yiExplain) > b {
+    display: block;
+  }
+  .yiLookup {
+    border-spacing: 1px;
+    padding: 3px;
+  }
+  .yiLookup .diagram,
+  .yiLookup th small {
+    display: none;
+  }
+  .yiLookup td button {
+    min-height: 46px;
+    padding: 0;
+  }
+  .yiLookup td button > span:last-child {
+    min-width: 0;
+    text-align: center;
+  }
+  .yiLookup b {
+    font-size: 13px;
+  }
+  .yiLookup :is(th, td) small {
+    font-size: 10px;
+  }
+}
+details :is(.yiInterpretation, .yiInterpretation div, .yiInterpretation p),
+.essay > p {
+  padding: 0;
+}
+.essay > .yiMyth[lang="zh-Hans"] {
+  margin-top: 4px;
+}
+.library p.voice {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.library p.voice[lang="en"] {
+  font-size: 15.5px;
+}

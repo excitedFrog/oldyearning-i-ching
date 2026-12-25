@@ -1,0 +1,1218 @@
+[
+  {
+    "name": "乾",
+    "Forge": {
+      "title": "The temper of a leap",
+      "line": 4,
+      "quote": "或躍在淵",
+      "essay": "The little word 或 leaves the leap undecided. A smith recognises that instant. Plunge the red iron into water and the curve of the dragon’s back will be set. For a while the dragon can try the air and fall back into deep water. Even creation needs a place where it can undo its first attempt.",
+      "question": "Which part of your work still needs the freedom to fall back into the water?",
+      "turn": "The dragon tests a shape in flight while the metal is still soft."
+    },
+    "Lantern": {
+      "title": "A witness at altitude",
+      "line": 5,
+      "quote": "飛龍在天，利見大人",
+      "essay": "From the field everyone can see the dragon. The dragon at that height has a harder time making out a single face. Even here the line counsels a meeting. The most conspicuous creature in the sky suffers a peculiar blindness. It takes another pair of eyes to tell it how high it has flown.",
+      "question": "Whose face has grown difficult to distinguish since your ascent?",
+      "turn": "At the height of its visibility the dragon needs a witness of its own."
+    }
+  },
+  {
+    "name": "坤",
+    "Grail": {
+      "title": "The mouth of the sack",
+      "line": 4,
+      "quote": "括囊，无咎无譽",
+      "essay": "Grain kept for sowing must survive a winter in the company of hungry people. I tie the sack shut and feel the little mouths of next year pressing against my palm. The Grail can keep a fast. No one praises the hand that has to choose between two seasons of hunger.",
+      "question": "For whose future appetite have you tied the cord so tightly?",
+      "turn": "A hand withholds the grain that will feed a season still unborn."
+    },
+    "Heart": {
+      "title": "The weight of a field",
+      "line": -1,
+      "quote": "厚德載物",
+      "essay": "Every spring the furrow opens in almost the same place. A thin soil soon gives out beneath such fidelity. The earth in this image has depth enough to bear many kinds of life, each taking a different thing from it. The secret of an enduring kindness may lie several feet below the part anyone receives.",
+      "question": "What puts substance back into the ground you keep making available to others?",
+      "turn": "The earth spends its depth to keep a thousand different lives in motion."
+    }
+  },
+  {
+    "name": "屯",
+    "Grail": {
+      "title": "The first drop of milk",
+      "line": 5,
+      "quote": "屯其膏",
+      "essay": "There is nourishment here, held up somewhere between the source and the mouth. A valley promised rain can wait longer than a new root. At the beginning, the great ambition to feed everyone has a curious rival in the Grail. One mouth close enough to reach can make the whole body give milk.",
+      "question": "Which small, immediate hunger could draw your abundance out of hiding?",
+      "turn": "A single hungry mouth draws forth a bounty too scant to spread abroad."
+    },
+    "Heart": {
+      "title": "A knot before the cloth",
+      "line": -1,
+      "quote": "君子以經綸",
+      "essay": "Thunder can wake a seed in an instant. It takes a much quieter rhythm to keep a new life from coming apart. The weaver sorts the first tangle of threads and gives each a neighbour to cross. By evening a little cloth exists. Tomorrow’s work has something to hold on to.",
+      "question": "What could you put in place tonight that the next morning’s hands could find?",
+      "turn": "A beginning gains a pulse as loose threads learn to hold one another."
+    },
+    "Knock": {
+      "title": "Hooves outside the gate",
+      "line": 2,
+      "quote": "匪寇婚媾",
+      "essay": "The riders are suitors. It takes a moment to learn this and ten years for the marriage to follow. There are two thresholds here. The first admits the truth about the stranger. The second opens from the bride’s side, and all the horses waiting outside have no purchase on its latch.",
+      "question": "Where have you mistaken understanding an offer for having to accept it?",
+      "turn": "The riders declare their purpose long before the bride is ready to open the gate."
+    }
+  },
+  {
+    "name": "蒙",
+    "Lantern": {
+      "title": "The light of one answer",
+      "line": 0,
+      "quote": "初筮告，再三瀆",
+      "essay": "The first answer lights a narrow strip of ground. Ask again and the shadows move. Ask often enough and every direction has enjoyed a moment of perfect clarity. There is a severity in the oracle’s eventual silence. It leaves the beginner with just enough light to become answerable for a step.",
+      "question": "What did the first answer make possible before you began comparing it with the others?",
+      "turn": "The oracle limits its light so a beginner must venture beyond it."
+    },
+    "Moth": {
+      "title": "An apprentice at sixty",
+      "line": 5,
+      "quote": "童蒙，吉",
+      "essay": "The fifth place belongs to someone accustomed to being consulted. To stand there and ask a child’s question costs a whole wardrobe of accomplishments. Moth has been eating through that wardrobe for years. At the spring the most delicious possibility is that an honest answer might oblige me to begin my education again.",
+      "question": "What would you be eager to learn if nobody remembered what you were supposed to know?",
+      "turn": "A familiar authority slips out of its clothes and becomes teachable again."
+    }
+  },
+  {
+    "name": "需",
+    "Grail": {
+      "title": "A feast on this bank",
+      "line": 5,
+      "quote": "需于酒食",
+      "essay": "We had packed the wine for the far shore. Opening it here feels almost treasonous, as though delight on this bank might cost us the will to cross. The first cup goes round. Suddenly the people I thought of as fellow passengers have names, and the voyage has acquired a history before it begins.",
+      "question": "What pleasure have you made conditional on a crossing whose date you cannot know?",
+      "turn": "Wine set aside for arrival gives the waiting company a life together."
+    },
+    "Winter": {
+      "title": "A keel in the mud",
+      "line": 3,
+      "quote": "需于泥，致寇至",
+      "essay": "The boat lies still in both places, on the sand and in the mud. Only in the second does each hour tighten the grip on its keel. Winter has an exacting eye for the difference between kinds of stillness. An interval that once preserved every choice can quietly harden around the feet.",
+      "question": "What has become harder to leave with every uneventful day?",
+      "turn": "The mud takes hold of a vessel whose passengers believe they are free to wait."
+    }
+  },
+  {
+    "name": "訟",
+    "Edge": {
+      "title": "Three times before noon",
+      "line": 6,
+      "quote": "終朝三褫之",
+      "essay": "I won a belt of honour and spent the morning losing it three times. Every hand that stripped it off gave me a fresh grievance, exquisitely fitted to my waist. A quarrel has found a way to reproduce itself inside a victory. I begin to suspect that my opponent could retire and the belt would carry on the fight.",
+      "question": "Which part of your hoped-for victory would keep you coming back to court?",
+      "turn": "The victor’s prize supplies the injury required for the next dispute."
+    }
+  },
+  {
+    "name": "師",
+    "Edge": {
+      "title": "A general keeps the hour",
+      "line": 4,
+      "quote": "師左次，无咎",
+      "essay": "Across the valley the enemy drums announce an excellent hour for battle. Our general orders the tents pitched. Soldiers accustomed to measuring courage by the proximity of the other army find this a bitter trial. The rival has already chosen a field for us. Must we let him appoint our hour as well?",
+      "question": "Which of your urgent decisions would delight the person pressing you to make it?",
+      "turn": "The army makes camp and denies its rival the choice of an hour."
+    },
+    "Forge": {
+      "title": "The metal after the war",
+      "line": 6,
+      "quote": "開國承家，小人勿用",
+      "essay": "When the campaign ends, a commander must apportion the land. It is tempting to cast the new country in the mould of the victorious army. The very qualities that made one man useful at a breach might make him a terrible neighbour for the next forty years. The mould, too, can be broken.",
+      "question": "What emergency arrangement are you about to give a permanent address?",
+      "turn": "Victory leaves the founders a dangerous mould in which to cast a country."
+    }
+  },
+  {
+    "name": "比",
+    "Heart": {
+      "title": "The fourth side of the hunt",
+      "line": 5,
+      "quote": "王用三敺，失前禽",
+      "essay": "The king drives the game from three sides. On the fourth, grass bends and springs back behind the escaping animals. A circle of friends also needs a direction in which someone can walk away unharmed. Each evening the bowls come out again. Leave someone free to go, and their return becomes a gift.",
+      "question": "What would happen to a member of your circle who missed the next gathering by choice?",
+      "turn": "A circle keeps its living rhythm by leaving one side open to departure."
+    }
+  },
+  {
+    "name": "小畜",
+    "Knock": {
+      "title": "A key made of rain",
+      "line": 0,
+      "quote": "密雲不雨",
+      "essay": "The field stands open to the sky. There is no roof to pierce, no bolt to draw, and still the water cannot come through. Knock finds its most elusive door in a change of state. The whole weight of a cloud must gather into one drop before the distance to the field becomes a way down.",
+      "question": "What needs to gather on the other side of an opening you have already made?",
+      "turn": "The sky has room enough, yet the first drop must still take shape."
+    },
+    "Moth": {
+      "title": "One night short of full",
+      "line": 6,
+      "quote": "月幾望",
+      "essay": "I had watched the clouds for rain. Now that it has fallen I catch myself watching the moon, which lacks the smallest sliver of being full. How deftly my longing has moved house. Give it a clear night and a whole wet country and it can live quite comfortably on that scrap of missing light.",
+      "question": "What tiny imperfection has inherited all the longing your last success was meant to satisfy?",
+      "turn": "With the rain finally fallen, desire migrates to a hairline of missing moon."
+    }
+  },
+  {
+    "name": "履",
+    "Edge": {
+      "title": "A tremor in the foot",
+      "line": 4,
+      "quote": "履虎尾，愬愬終吉",
+      "essay": "The foot on the tiger’s tail begins to tremble. A swordsman might recognise the tremor as a form of knowledge. Before the mind has calculated its chances, the body has admitted the presence of another will. For one perilous moment even the muscles of the smaller creature can take counsel with the larger.",
+      "question": "What has your body already understood about the power of the person facing you?",
+      "turn": "Fear gives the foot a precise sense of the strength beneath it."
+    },
+    "Knock": {
+      "title": "Permission read backwards",
+      "line": 6,
+      "quote": "視履考詳",
+      "essay": "At the end of the path I turn to inspect my footprints. A passage that felt wonderfully easy from my side has left a deep heel mark in someone else’s territory. I had taken the absence of teeth in my ankle for permission. The print survives long enough to let me reconsider.",
+      "question": "Where have you treated a person’s restraint as an invitation to cross again?",
+      "turn": "The traveller reads the terms of a crossing in the tracks left behind."
+    }
+  },
+  {
+    "name": "泰",
+    "Heart": {
+      "title": "A field beneath the field",
+      "line": 1,
+      "quote": "拔茅茹以其彙",
+      "essay": "Pull a single grass stem and a company of roots rises with it, trailing soil. The speed with which people move together in a good season seems almost miraculous. Down in the dark, small daily favours have been growing sideways for years. A single tug makes the extent of that patient work briefly visible.",
+      "question": "Whose small, repeated kindness made your recent good fortune possible?",
+      "turn": "A season of easy movement reveals the roots grown through years of quiet exchange."
+    },
+    "Knock": {
+      "title": "The ford beyond our friends",
+      "line": 2,
+      "quote": "用馮河，不遐遺",
+      "essay": "For the first time in years the river can be crossed on foot. Everyone near the ford knows by breakfast. By evening we are congratulating ourselves on a reunion, with all the old familiar faces round the table. The door will be truly wide when news of it reaches the last house upriver.",
+      "question": "Who lives beyond the reach of the people you usually tell first?",
+      "turn": "The open ford acquires its full width when word reaches the distant houses."
+    }
+  },
+  {
+    "name": "否",
+    "Edge": {
+      "title": "The salary of silence",
+      "line": -1,
+      "quote": "不可榮以祿",
+      "essay": "A letter of appointment travels easily between two floors where an honest report can no longer pass. I recognise the hand that signed it. With this handsome salary my old opponent offers to install the quarrel inside me, where I can spend my working days deciding how much truth a livelihood will bear.",
+      "question": "Whose work of keeping you quiet would become your own if you accepted the offer?",
+      "turn": "The adversary offers a salary to anyone willing to fight the battle within."
+    },
+    "Winter": {
+      "title": "The cord around the mulberry",
+      "line": 5,
+      "quote": "其亡其亡，繫于包桑",
+      "essay": "Just as speech begins to travel between the floors again, someone whispers twice that all this could perish. Winter has kept those words for the thaw. We go outside and fasten what matters to the thick roots of the mulberry. Remembering how an institution died can be a practical service to its successor.",
+      "question": "What should be secured while everyone else is celebrating the return of ordinary life?",
+      "turn": "The memory of collapse ties a recovering world to something harder to uproot."
+    }
+  },
+  {
+    "name": "同人",
+    "Heart": {
+      "title": "The breath between sobs",
+      "line": 5,
+      "quote": "先號啕而後笑",
+      "essay": "Two people who have spent years trying to reach each other meet at last. They make a terrible noise. Somewhere in the convulsion of weeping, one breath catches differently and both begin to laugh. Heart keeps time through that change of register. The body can carry a friendship across an interval that no account of the missing years could fill.",
+      "question": "With whom could you allow a reunion to be as untidy as the separation was painful?",
+      "turn": "A shared breath carries two people from the grief of separation into laughter."
+    },
+    "Lantern": {
+      "title": "Fire in an open field",
+      "line": 0,
+      "quote": "同人于野",
+      "essay": "Out in the field anyone can approach our fire. By its light a stranger begins to read the agreement we made in the family house. She stops at a word we have used since childhood and asks whom it includes. The most searching illumination can come from a person who has yet to learn our language.",
+      "question": "Which word in your shared purpose would you find hardest to explain to a newcomer?",
+      "turn": "In the open field a stranger can read the small print of fellowship."
+    }
+  },
+  {
+    "name": "大有",
+    "Grail": {
+      "title": "How much a cart can carry",
+      "line": 2,
+      "quote": "大轝以載，有攸往",
+      "essay": "The storehouse has taught me to think of wealth in measures of grain. The carter has other measures. How much will the axle bear, how far will the ox walk, how many mouths lie along the road? In the Grail’s arithmetic a fortune begins to yield its richest pleasures on the day it acquires a destination.",
+      "question": "Where would you send the first cart if your wealth were measured by what reached its destination?",
+      "turn": "A road and a hungry town give the full cart a purpose."
+    },
+    "Lantern": {
+      "title": "The patron’s noonday",
+      "line": -1,
+      "quote": "遏惡揚善",
+      "essay": "Fire at the top of the sky leaves the patron nowhere to stand outside the light. Each time I pay someone to do a thing, I make it easier for that thing to happen again. Read my accounts in daylight and you will find a remarkably exact statement of the world I believe ought to exist.",
+      "question": "What practice did your last generous payment help to flourish?",
+      "turn": "In the noon light expenditure becomes a public record of what the owner encourages."
+    }
+  },
+  {
+    "name": "謙",
+    "Lantern": {
+      "title": "An honest survey",
+      "line": -1,
+      "quote": "裒多益寡，稱物平施",
+      "essay": "A surveyor who understates the height of the buried mountain will come up short when it is time to move earth into the hollows. Modesty requires an almost merciless accuracy about the extent of a gift. The people in the low places have a claim on the very surplus I find it becoming to deny.",
+      "question": "What could you offer if you gave an exact account of your abilities?",
+      "turn": "Measuring the hidden mountain accurately reveals how much earth can reach the hollows."
+    },
+    "Winter": {
+      "title": "The end of a debt",
+      "line": 3,
+      "quote": "勞謙君子，有終吉",
+      "essay": "The workers finish the embankment and carry their tools home. Years later, at every flood, the village still owes them its dry floors. There is a second completion available to the maker of a useful thing. One winter evening the old account of gratitude can be closed, leaving the village free to sleep.",
+      "question": "Whose thanks for a kindness long past do you still listen for?",
+      "turn": "A finished work can go on protecting people after the claim to gratitude expires."
+    }
+  },
+  {
+    "name": "豫",
+    "Grail": {
+      "title": "A taste for approval",
+      "line": 3,
+      "quote": "盱豫，悔",
+      "essay": "Halfway through the dance I glance up at the balcony. Someone important smiles. From that instant I dance for a second smile, and the music has to wait on the movements of a mouth. The Grail can turn a pleasure freely given by the whole room into a thirst that only one person can relieve.",
+      "question": "Whose glance has acquired the power to spoil an evening you were already enjoying?",
+      "turn": "A dancer’s pleasure narrows to a thirst for one face in the crowd."
+    },
+    "Heart": {
+      "title": "A measure for the ancestors",
+      "line": -1,
+      "quote": "作樂崇德",
+      "essay": "Thunder comes out of the earth once. A drummer can give it a measure that children learn and carry home. In the old ceremony even the ancestors have a place in the music. Heart makes a peculiar use of collective excitement, teaching a roomful of bodies how to remember together after the last witness dies.",
+      "question": "What do you want the youngest person in the room to carry away in their body?",
+      "turn": "The drum gives a passing thrill a rhythm that can outlive its first witnesses."
+    }
+  },
+  {
+    "name": "隨",
+    "Moth": {
+      "title": "The hour the guide sleeps",
+      "line": -1,
+      "quote": "嚮晦入宴息",
+      "essay": "At dusk the guide lies down. For a week I have put my feet where his feet went, acquiring a slight limp and an appetite for the smell of wet leaves. Now the Wood begins its evening business. I lie awake with a wish that seems entirely my own. Yesterday I would have called it his.",
+      "question": "Which desire of yours first arrived disguised as loyalty to another person?",
+      "turn": "By nightfall the follower has borrowed a desire along with the stranger’s gait."
+    }
+  },
+  {
+    "name": "蠱",
+    "Forge": {
+      "title": "Six days around a cut",
+      "line": 0,
+      "quote": "先甲三日，後甲三日",
+      "essay": "Three days before the work, I watch the bowl being washed and put away wet. Three days after, I visit the cupboard again. It takes only a morning to turn a fresh vessel on the lathe. The harder transformation is the one that must take place in the hand that puts it back.",
+      "question": "Which small habit could quietly undo the repair you are proudest of?",
+      "turn": "The repair must reach the hand that returns a damp bowl to the cupboard."
+    },
+    "Winter": {
+      "title": "The dead man’s intention",
+      "line": 1,
+      "quote": "幹父之蠱",
+      "essay": "My father carved this bowl to feed us. Now the wood has gone soft and we can keep either the bowl or the use he intended for it. Winter allows the dead a strange kind of generosity. Once the maker can no longer speak, the heir must decide what he would have consented to lose.",
+      "question": "What might you have to bury in order to keep faith with the person who left it to you?",
+      "turn": "A child honours the dead by deciding which part of an inheritance may end."
+    }
+  },
+  {
+    "name": "臨",
+    "Heart": {
+      "title": "Lessons for the eighth month",
+      "line": 0,
+      "quote": "至于八月有凶",
+      "essay": "During the good months the teacher comes down to the water every day. The pupils bring their questions to the same stone. With the eighth month in mind, she begins to sit a little farther off, where she can hear them explaining things to each other. A lesson has found a second heartbeat.",
+      "question": "What have you taught someone to do that they could now teach in your absence?",
+      "turn": "The approaching turn of the season makes a teacher listen for other teachers."
+    },
+    "Knock": {
+      "title": "A door at water level",
+      "line": 4,
+      "quote": "至臨，无咎",
+      "essay": "From the high window I used to wonder why the people below seldom came to see me. Today I descend the stairs carrying a petition of my own. At water level I discover how long a visitor must stand in the cold before anyone inside can hear a knock. I own every stair I have just descended.",
+      "question": "What does it cost someone to reach you through the arrangements you made for your convenience?",
+      "turn": "By walking downstairs, the official learns the price of admission to the house above."
+    }
+  },
+  {
+    "name": "觀",
+    "Lantern": {
+      "title": "A mirror in a distant village",
+      "line": 5,
+      "quote": "觀我生，君子无咎",
+      "essay": "The ruler bends over the basin to examine his life. The 小象 sends him to look at the people. There is his reflection, miles away, in the hour a miller gets home and the flour left in her bin. The Watchman could devise few crueller mirrors than the ordinary day of a stranger who lives under one’s decisions.",
+      "question": "In whose daily routine would you find the clearest reflection of how you use your authority?",
+      "turn": "The ruler’s true likeness appears in the ordinary hours of a subject’s day."
+    }
+  },
+  {
+    "name": "噬嗑",
+    "Edge": {
+      "title": "The taste of an old injury",
+      "line": 3,
+      "quote": "噬昔肉，遇毒",
+      "essay": "Bite into a dispute cured hard by years of keeping and the bitterness enters your own mouth. I sat down to judge between two enemies. An hour later I have begun to enjoy the defeat of one of them. Edge has found a third participant in the very person appointed to end the quarrel.",
+      "question": "When did you first catch yourself hoping one side would suffer?",
+      "turn": "An old quarrel recruits its judge through the bitter pleasure of taking sides."
+    },
+    "Lantern": {
+      "title": "An arrow in the meat",
+      "line": 4,
+      "quote": "噬乾胏，得金矢",
+      "essay": "The tooth strikes metal. At last there is something to lay on the table, a fragment everyone can see and touch. Under the lamp the arrowhead gives a brilliant account of its shape and keeps absolute silence about the hand that loosed it. Evidence has edges. The eye has to learn where they are.",
+      "question": "How much of your verdict rests on a story you supplied for a single hard fact?",
+      "turn": "An arrowhead brings certainty about the wound while the archer remains in shadow."
+    }
+  },
+  {
+    "name": "賁",
+    "Grail": {
+      "title": "A small bundle of silk",
+      "line": 5,
+      "quote": "束帛戔戔",
+      "essay": "On the way to the garden my little bundle of silk grows more embarrassing with every step. I had wanted the recipient to gasp at its beauty. By the time I arrive I know exactly which of us I had hoped to please. Then she unfolds the cloth against her cheek and surprises us both.",
+      "question": "What response have you secretly included in the price of your gift?",
+      "turn": "A modest gift brings the giver’s appetite for admiration to the surface."
+    },
+    "Lantern": {
+      "title": "The jurisdiction of firelight",
+      "line": -1,
+      "quote": "明庶政，无敢折獄",
+      "essay": "Fire at the foot of the mountain picks out every fold in a sleeve. By this light a clerk can put the day’s affairs in order. A judge looking at the same sleeve might think a trembling cuff sufficient proof of guilt. There is a discipline to knowing exactly which decisions a beautiful light can support.",
+      "question": "What judgment have you been tempted to make on the strength of a telling detail?",
+      "turn": "A light fit for reading fine detail has no authority to pronounce a sentence."
+    },
+    "Moth": {
+      "title": "The last colour in the box",
+      "line": 6,
+      "quote": "白賁，无咎",
+      "essay": "When all the paints have gone back into their box, white remains. I put it on with the same careful strokes I once reserved for vermilion. Moth finds the last ornament particularly hard to shed. It is the wish to be recognised, at a glance, as someone who has given up ornament.",
+      "question": "Who would have to see your bare face for the act of uncovering it to feel complete?",
+      "turn": "The wish to appear unadorned becomes the most intimate mask of all."
+    }
+  },
+  {
+    "name": "剝",
+    "Moth": {
+      "title": "The last disguise",
+      "line": 4,
+      "quote": "剝牀以膚",
+      "essay": "For a long time the knife took only wood. Each shaving curled like a lock of hair, and I felt lighter watching it fall. Then the grain acquired a pulse. There is a dreadful vanity in believing that somewhere under all these skins a truer creature waits to be set free.",
+      "question": "Which part of yourself have you called a disguise because it hurts to keep it?",
+      "turn": "The delight of shedding reaches living skin and still feels like delight."
+    },
+    "Winter": {
+      "title": "An inheritance of bitterness",
+      "line": 6,
+      "quote": "碩果不食",
+      "essay": "The last fruit has outlived the hands that planted the orchard. Winter asks a curious observance of the survivor. Let the flesh darken where it hangs on the bare branch. Someone who never knew the taste of this autumn will have a claim on the stone inside it.",
+      "question": "What would you leave unconsumed for a stranger who might come after you?",
+      "turn": "The last fruit passes beyond the reach of appetite into the keeping of the unborn."
+    }
+  },
+  {
+    "name": "復",
+    "Heart": {
+      "title": "The erring pulse",
+      "line": 3,
+      "quote": "頻復，厲无咎",
+      "essay": "I have come back so many times that I dread the sound of my own apology. Yet the heart makes its living by returning to the place it left a moment ago. Each lapse costs the body something. Each fresh contraction keeps the lapse from being the last thing the body does.",
+      "question": "Which repair have you put off out of shame at having to make it again?",
+      "turn": "A fallible heart keeps faith through the repeated labour of coming back."
+    },
+    "Knock": {
+      "title": "A way out of company",
+      "line": 4,
+      "quote": "中行獨復",
+      "essay": "There is a door in the middle of the procession. One person passes through it by turning round. The others go on talking, making room for the returning body almost without noticing. What unsettles me about so ordinary an exit is the suspicion that I was always free to take it.",
+      "question": "Whose permission are you still waiting for in the middle of the road?",
+      "turn": "One traveller finds a private doorway in a road the whole company shares."
+    },
+    "Winter": {
+      "title": "A day without an audience",
+      "line": -1,
+      "quote": "至日閉關",
+      "essay": "On the day the light begins to return, the passes close. The merchants stay home. Even the sovereign gives up the right to go out and inspect the realm. I think of the first stirring in the earth and the extraordinary courtesy of leaving it unwitnessed for a day.",
+      "question": "What fragile recovery have you been asking to prove itself every morning?",
+      "turn": "The closed passes give a beginning one day of freedom from inspection."
+    }
+  },
+  {
+    "name": "无妄",
+    "Lantern": {
+      "title": "The reach of the tether",
+      "line": 3,
+      "quote": "行人之得，邑人之災",
+      "essay": "A traveller gains an ox. The village suffers for it. By evening every light in the village shines on a neighbour’s face, searching for the guilty look. Lantern can be pitiless in a more exacting way. Hold the beam on the empty tether until the wish for a culprit becomes visible too.",
+      "question": "How much of your certainty comes from needing someone close enough to accuse?",
+      "turn": "The empty tether brings the village’s hunger for a culprit into view."
+    },
+    "Moth": {
+      "title": "Before the field has a price",
+      "line": 2,
+      "quote": "不耕穫，不菑畬",
+      "essay": "Long before the first furrow I have spent the harvest. In that imagined house lives a finer version of me, already bored with the view. To put my hand to the plough in innocence I must lose a whole future, including the person for whose sake I meant to work.",
+      "question": "What would still draw your hand to this work if the future you imagined went missing?",
+      "turn": "The first furrow buries a whole imagined life already paid for with the harvest."
+    }
+  },
+  {
+    "name": "大畜",
+    "Edge": {
+      "title": "An adversary close at hand",
+      "line": 2,
+      "quote": "輿說輹",
+      "essay": "A small fitting lies in the dust beside the chariot. With the axle unfastened, all the horses in the world could scarcely get me to the battle. I know the hour when my blood will rise. In the cool of the morning I have prepared an adversary for that hour, with my own hands.",
+      "question": "What could your quiet hand put beyond the reach of your angry one?",
+      "turn": "The charioteer arranges a contest between present foresight and future fury."
+    },
+    "Forge": {
+      "title": "The lesson in the wrist",
+      "line": 3,
+      "quote": "日閑輿衛",
+      "essay": "Every morning the same turn of the reins, until a decision that once took a minute lives in the wrist. A smith can see the colour at which iron takes a set. The driver discovers what the years have made of the hand on the first day the horse shies.",
+      "question": "Which movement are you teaching yourself to make before thought can intervene?",
+      "turn": "Daily rehearsal gives the body a judgment it can exercise at speed."
+    }
+  },
+  {
+    "name": "頤",
+    "Grail": {
+      "title": "An appetite caught by sight",
+      "line": 1,
+      "quote": "舍爾靈龜，觀我朵頤",
+      "essay": "Watch my jaw move and feel the water gather in your mouth. I have given you a hunger without surrendering a morsel. The precious tortoise lies forgotten at your feet. This is one of the Grail’s quieter births, the instant another person’s pleasure acquires a body in which to go on wanting.",
+      "question": "Whose enjoyment were you watching when this hunger first seemed to be your own?",
+      "turn": "The sight of another mouth eating gives birth to a hunger of your own."
+    }
+  },
+  {
+    "name": "大過",
+    "Edge": {
+      "title": "The weight of a worthy opponent",
+      "line": 3,
+      "quote": "棟橈",
+      "essay": "The ridgepole has held the roof alone for so long that I can almost hear it take offence at the offer of a prop. An equal weight pressing back is how a strong thing learns its strength. At what point did the contest become dearer to the beam than the people sleeping under it?",
+      "question": "Who sleeps beneath the burden you take pride in carrying alone?",
+      "turn": "The proud beam discovers how much it needs the weight that threatens to break it."
+    },
+    "Forge": {
+      "title": "The craft of giving way",
+      "line": 1,
+      "quote": "藉用白茅",
+      "essay": "The vessel is finished. Now comes the work of placing it in the world. A little white grass laid beneath the base yields to every irregularity the kiln has made permanent. The last act of the maker may be to give a hard thing somewhere soft to rest.",
+      "question": "Where could you change the surface that bears the weight of your finished work?",
+      "turn": "A bed of soft grass completes the work of the kiln."
+    },
+    "Winter": {
+      "title": "Two verdicts on a drowning",
+      "line": 6,
+      "quote": "過涉滅頂，凶，无咎",
+      "essay": "The water closes over a head. Calamity, says the line, and then, blameless. There is a pause between those verdicts long enough for a funeral. Winter keeps them separate. The loss deserves its full weight in grief, even when the person who waded out deserves every word of our praise.",
+      "question": "Whose loss have you tried to make smaller by calling the sacrifice noble?",
+      "turn": "Grief can name the full extent of a disaster and leave the drowned blameless."
+    }
+  },
+  {
+    "name": "坎",
+    "Edge": {
+      "title": "The size of a victory",
+      "line": 2,
+      "quote": "坎有險，求小得",
+      "essay": "In the second pit I know the enemy well enough to bargain. A ledge the width of a heel will do. With my weight on that foot I can ease one finger at a time off the rock. I had imagined that victory would feel grander than the blood coming back into my hand.",
+      "question": "What small advantage would let you loosen your grip for a minute?",
+      "turn": "A foothold wins a moment of rest in the middle of danger."
+    },
+    "Knock": {
+      "title": "The measure of a window",
+      "line": 4,
+      "quote": "内約自牖",
+      "essay": "A window too narrow for a prisoner is wide enough for a jar of wine and a bowl of grain. The hand that takes the bowl can touch the hand that offers it. A wall has ceased to be absolute, and the person outside has acquired a reason to return tomorrow.",
+      "question": "What could pass between you even while the larger way remains closed?",
+      "turn": "The window admits a small kindness and binds the giver to the person inside."
+    }
+  },
+  {
+    "name": "離",
+    "Forge": {
+      "title": "A fire without a home",
+      "line": 4,
+      "quote": "焚如，死如，棄如",
+      "essay": "Give a flame the whole store of oil at once and for an instant you will have a second sun. Then try to light the lamp with what remains. The Forge has a peculiar temptation here. In the ecstasy of changing everything at once it can consume the conditions of its own return.",
+      "question": "What would be left to kindle tomorrow if you spent all your fire tonight?",
+      "turn": "The sudden blaze destroys the very hearth that could have housed it."
+    },
+    "Lantern": {
+      "title": "The interval between two lights",
+      "line": -1,
+      "quote": "繼明照于四方",
+      "essay": "At the changing of the watch there is a moment when both lamps are burning. By the first I can read the chart. By the second I see a finger resting on a passage I have passed over for years. A light succeeds mine when it can disclose something I had quite sincerely missed.",
+      "question": "Whose hand would you trust to turn the lamp on a gap in your own account?",
+      "turn": "A second light carries the first sight further by revealing what its keeper missed."
+    }
+  },
+  {
+    "name": "咸",
+    "Grail": {
+      "title": "Room at the lip",
+      "line": -1,
+      "quote": "虛受人",
+      "essay": "I have filled the cup to the lip with everything I hope you will say. A single drop of your own choosing would spill it. The lake on the mountain teaches an appetite difficult for the Grail to cultivate, the wish to receive a person capable of surprising the host.",
+      "question": "What answer have you already poured into the space you offered someone else?",
+      "turn": "Desire leaves a little room in the cup for an unforeseen reply."
+    },
+    "Moth": {
+      "title": "A defection of the foot",
+      "line": 1,
+      "quote": "咸其拇",
+      "essay": "Only the great toe has gone over to the stranger’s side. My face still wears the expression I brought into the room. I could stand here for another hour and keep every promise I made before arriving. Somewhere in the dark of a shoe a different life has already taken its bearings.",
+      "question": "Which way has your body turned while your answer is still undecided?",
+      "turn": "The smallest movement gives away an allegiance the rest of the body has yet to discover."
+    }
+  },
+  {
+    "name": "恒",
+    "Heart": {
+      "title": "The empty hunting ground",
+      "line": 4,
+      "quote": "田无禽",
+      "essay": "Every dawn the hunter rises. At home the children wake to the familiar click of the latch. Years have passed since game came this way. A rhythm can survive the disappearance of everything it once sustained, and there is comfort in hearing it. There is also the matter of the children’s breakfast.",
+      "question": "What did this faithful observance once provide, and when did you last bring it home?",
+      "turn": "The daily hunt keeps its rhythm long after it ceases to feed the house."
+    }
+  },
+  {
+    "name": "遯",
+    "Edge": {
+      "title": "The length of a hatred",
+      "line": -1,
+      "quote": "不惡而嚴",
+      "essay": "I have withdrawn beyond the reach of my rival’s sword. Each night I allow him across the distance to rehearse an argument in my head. Hatred has a longer reach than steel. To hold this new ground I must give up the pleasure of winning those small, private engagements.",
+      "question": "In which part of your day does the opponent you left behind still choose the hour of battle?",
+      "turn": "A retreat reaches its full distance when hatred can no longer summon the adversary."
+    },
+    "Winter": {
+      "title": "The warmth left on a chair",
+      "line": 4,
+      "quote": "好遯君子吉",
+      "essay": "It would be easier to close this room for good if I could find some fault with it. The chair still fits me. A little heat lingers in the cushion. Winter can end a season while it is still dear, sparing the departing guest the labour of spoiling every memory on the way out.",
+      "question": "What may you go on loving after you have given up your place there?",
+      "turn": "An ending can leave the affection that preceded it entirely intact."
+    }
+  },
+  {
+    "name": "大壯",
+    "Edge": {
+      "title": "The fence learns the horns",
+      "line": 3,
+      "quote": "羝羊觸藩，羸其角",
+      "essay": "The fence began as a loose weave of twigs. With each twist of his head the ram teaches it the exact curve of his horns. He has contributed the force, the design and most of the time required to make a trap that fits him alone.",
+      "question": "Which of your favourite attacks has taught the obstacle how to hold you?",
+      "turn": "The ram lends his enemy the force to bind him more precisely."
+    },
+    "Forge": {
+      "title": "The belly of the cart",
+      "line": 4,
+      "quote": "壯于大轝之腹",
+      "essay": "Put the strength of a horn in the belly of a wagon and it acquires strange new duties. It must take the weight of a sleeping child over a rut without waking her. The smith will know how finely he has worked the iron by the delicacy of the things that arrive whole.",
+      "question": "What fragile thing could travel safely if you gave your strength another shape?",
+      "turn": "Strength takes a load beneath it and discovers the exacting craft of gentleness."
+    }
+  },
+  {
+    "name": "晉",
+    "Forge": {
+      "title": "What the honours make",
+      "line": 0,
+      "quote": "錫馬蕃庶，晝日三接",
+      "essay": "By the third audience in a single day the court has begun to make a public figure out of a private person. The gift of horses needs grooms, pasture and a destination. Each honour strikes the hot metal again. Tomorrow a great many people will depend on the shape it takes tonight.",
+      "question": "What new obligation arrived with the distinction you had hoped would crown your work?",
+      "turn": "The ruler’s gifts recast a private achievement into a public office."
+    },
+    "Lantern": {
+      "title": "Dawn on the staircase",
+      "line": -1,
+      "quote": "自昭明德",
+      "essay": "From the foot of the stairs the rising figure looks almost golden. Up here the same sun shows me every place where I set a muddy shoe on somebody’s fingers. There is a use for the terrible intimacy of daylight. I can see exactly where to kneel and ask forgiveness.",
+      "question": "What does your ascent look like from the step just beneath your feet?",
+      "turn": "The light that makes an ascent glorious also shows the marks it left below."
+    }
+  },
+  {
+    "name": "明夷",
+    "Lantern": {
+      "title": "A lamp in the belly",
+      "line": 4,
+      "quote": "入于左腹，獲明夷之心",
+      "essay": "Inside the dark house I begin to understand which questions make the servants lower their eyes. By the time I reach the inner room I know enough to find the way out. A witness who carries the lamp discreetly may live to give an account of how the house came to be dark.",
+      "question": "What have you learned in the inner room that you can only speak of safely outside it?",
+      "turn": "A light carried low reveals the source of darkness and a way to leave it."
+    },
+    "Winter": {
+      "title": "The silence of Jizi",
+      "line": 5,
+      "quote": "箕子之明夷",
+      "essay": "At court Jizi lets his reputation for discernment die. I imagine the long silence afterwards, when even a friend might suppose that nothing keen survives behind those eyes. Winter asks him to keep a private vigil over the very faculty whose funeral he has allowed the court to hold.",
+      "question": "Whose good opinion would you find hardest to lose in order to keep your judgment free?",
+      "turn": "A public reputation goes to its grave to shelter a living conscience."
+    }
+  },
+  {
+    "name": "家人",
+    "Forge": {
+      "title": "The accent of the hearth",
+      "line": -1,
+      "quote": "風自火出",
+      "essay": "Years after leaving home I heard my father answer a frightened child in a railway carriage. He had been dead for a decade. The voice came from my own mouth. A household fashions certain phrases in the heat of ordinary quarrels, then sends them out into the world in the keeping of its children.",
+      "question": "Which sentence from your childhood would you like to take back to the fire and shape again?",
+      "turn": "A phrase forged at the hearth travels for years in a child’s voice."
+    },
+    "Heart": {
+      "title": "The cook’s place at supper",
+      "line": 2,
+      "quote": "在中饋",
+      "essay": "The household gathers at the same hour because someone begins work long before it. Listen closely to the beat that brings them in. A knife on the board, a ladle against the pot, the scrape of chairs. I count one chair too few whenever the cook has to eat standing up.",
+      "question": "What small change would let the person who gathers everyone else sit down among them?",
+      "turn": "The rhythm of supper reveals whose place at the table has been overlooked."
+    }
+  },
+  {
+    "name": "睽",
+    "Edge": {
+      "title": "Two ends of a saw",
+      "line": 0,
+      "quote": "小事吉",
+      "essay": "My neighbour and I disagree about the boundary. A tree has fallen across the lane. Each of us takes one end of the long saw and pulls in the direction he has always favoured. By noon there is a road between our houses again, and the boundary question is as lively as ever.",
+      "question": "Which small task could make honest use of the difference between you?",
+      "turn": "Two opponents put their contrary inclinations to work at either end of a saw."
+    },
+    "Lantern": {
+      "title": "The ghosts in the cart",
+      "line": 6,
+      "quote": "載鬼一車",
+      "essay": "From behind a drawn bow the wedding party looks like a cart full of ghosts. For once I wonder how much of this marvellous clarity I owe to the narrow space between my eye and the arrow. As the bow comes down, faces emerge from the crowd. I may have to welcome these people as kin.",
+      "question": "What could you see of the approaching stranger if you lowered your guard a little?",
+      "turn": "Lowering the bow lets the archer see kinship in a cart full of ghosts."
+    }
+  },
+  {
+    "name": "蹇",
+    "Edge": {
+      "title": "A quarrel on loan",
+      "line": 2,
+      "quote": "王臣蹇蹇，匪躬之故",
+      "essay": "The king’s servant has worn through another pair of shoes on the same difficult pass. The king remains at home. There is honour in meeting danger on another’s behalf, and a peril particular to that honour. The servant may grow so fond of the struggle that a safer road begins to look like a betrayal.",
+      "question": "Whose interests would suffer if you found an easier way to discharge this duty?",
+      "turn": "A faithful envoy may come to prize the mountain’s resistance above the king’s errand."
+    },
+    "Knock": {
+      "title": "The pass from the far side",
+      "line": 5,
+      "quote": "大蹇朋來",
+      "essay": "At the worst of the obstruction I hear stones moving. A friend is climbing towards me over ground I had declared impassable. Every path has two ends. By calling out exactly where I am stranded I have given someone at the other end of this one an address.",
+      "question": "What detail of your difficulty would tell a willing friend where to begin?",
+      "turn": "A precise account of being stranded opens a route for help to arrive."
+    }
+  },
+  {
+    "name": "解",
+    "Knock": {
+      "title": "The gate after pardon",
+      "line": -1,
+      "quote": "赦過宥罪",
+      "essay": "I can turn the key in a moment. It takes longer to persuade the neighbours to leave a place for the pardoned person at their tables. Knock follows the released prisoner down the street. At each familiar door the town must decide how far it meant the pardon to extend.",
+      "question": "Which ordinary invitation would give substance to the forgiveness you have offered?",
+      "turn": "A pardon has to pass through every door between the cell and home."
+    },
+    "Moth": {
+      "title": "The shape of the missing cord",
+      "line": 4,
+      "quote": "解而拇",
+      "essay": "I had worn the cord round my toe so long that I walked with a little turn of the foot. After it came loose a friend recognised me at a distance by that very turn. For an instant I wanted the cord back. I liked being known from so far away.",
+      "question": "How would you like to be recognised once the old constraint has gone from your walk?",
+      "turn": "The freed foot hesitates to lose the gait by which friends know it."
+    }
+  },
+  {
+    "name": "損",
+    "Grail": {
+      "title": "Two measures of grain",
+      "line": 0,
+      "quote": "二簋可用享",
+      "essay": "Two bowls will suffice for the offering. From the altar they look identical, one filled from a granary and the other from the bottom of a kitchen jar. The Grail can taste the difference. In the second bowl there is a little of the hunger someone will carry to bed tonight.",
+      "question": "What would you ask for if you knew whose portion went into the offering?",
+      "turn": "The simplest offering carries the taste of the meal its giver will miss."
+    },
+    "Winter": {
+      "title": "The third set of footprints",
+      "line": 3,
+      "quote": "三人行，則損一人",
+      "essay": "Two voices settle into the ease of conversation when the third traveller leaves. I have been one of the pair. I remember the relief. Winter recalls a smaller sound, the footfall that kept falling out of time with ours, and asks me to follow it a little way down the other road.",
+      "question": "Whose absence made this new intimacy possible, and what do you still owe them?",
+      "turn": "The ease of a pair preserves a silence where a third voice used to be."
+    }
+  },
+  {
+    "name": "益",
+    "Forge": {
+      "title": "A cut in the receiving branch",
+      "line": -1,
+      "quote": "見善則遷，有過則改",
+      "essay": "I brought home a cutting from a tree whose fruit I envied. The gardener took her knife to my own tree first. I had thought admiration a generous feeling, quite sufficient in itself. The blade showed me how much of my present shape I intended to keep while acquiring another person’s virtues.",
+      "question": "What habit of your own would have to give way for an admired virtue to take?",
+      "turn": "To receive a new virtue the living branch must bear a deliberate cut."
+    },
+    "Heart": {
+      "title": "A gift with a pulse",
+      "line": 5,
+      "quote": "有孚惠心，勿問元吉",
+      "essay": "Once the graft takes, the gardener can leave. Sap rises through the join each spring without anyone standing by to ask the branch whether it is grateful. There is an intimacy in giving someone the means to flourish through seasons of your absence, and a small, private grief in becoming dispensable.",
+      "question": "Could you rejoice in the first good season that happens entirely without you?",
+      "turn": "A gift comes alive when it can sustain another season in the giver’s absence."
+    }
+  },
+  {
+    "name": "夬",
+    "Edge": {
+      "title": "A decision without a grimace",
+      "line": 3,
+      "quote": "壯于頄，有凶",
+      "essay": "Before speaking I caught my face in the glass. My jaw had set in the very expression I used to dread across the table. A decision had to be made, and I knew what it was. I waited until I could deliver it without lending my adversary the use of my face.",
+      "question": "What would your decision sound like if you let the anger leave your voice first?",
+      "turn": "The speaker breaks with an adversary by refusing to wear his expression."
+    },
+    "Knock": {
+      "title": "The first claim downstream",
+      "line": -1,
+      "quote": "施祿及下",
+      "essay": "A crack high in the reservoir becomes a river somewhere below. Once it opens, the villages downstream have a claim on the water that was hoarded above them. Knock asks a question of the keeper still standing by the sluice. Who will have the right to open it next time?",
+      "question": "Who should hold a key once the resources you controlled have begun to flow?",
+      "turn": "The breach gives those downstream a claim on what was kept above them."
+    },
+    "Lantern": {
+      "title": "An accusation in daylight",
+      "line": 0,
+      "quote": "揚于王庭",
+      "essay": "Alone I practised the accusation until every word rang true. In the royal court a witness rises to question the date. This is the terrible bargain of speaking in public. The light I have summoned to fall on a wrong must also fall on the hand that wrote the charge.",
+      "question": "Which fact in your account would you least like a witness to correct in public?",
+      "turn": "A public declaration exposes the accuser to the same scrutiny as the accused."
+    }
+  },
+  {
+    "name": "姤",
+    "Grail": {
+      "title": "The guest’s portion",
+      "line": 2,
+      "quote": "包有魚，无咎，不利賓",
+      "essay": "I can make a fine story out of what happened between us. By supper I could have the whole table leaning in. Grail feels the appetite of the guests through the wrapping of the fish. To keep it wrapped is to discover how much of my delight in an encounter came from imagining the faces of its future audience.",
+      "question": "Whose confidence have you been saving for a hungry table?",
+      "turn": "A private delight comes under pressure to feed a roomful of strangers."
+    },
+    "Knock": {
+      "title": "The wind has an address",
+      "line": -1,
+      "quote": "后以施命誥四方",
+      "essay": "Under heaven the wind goes everywhere. The ruler sends a proclamation after it. Knock knows how differently a summons sounds at either end of the road. From the palace it is a breath, a passing thought given voice. At a distant door a family rises, dresses and changes the whole direction of its life.",
+      "question": "Which of your passing wishes reaches someone else with the force of an order?",
+      "turn": "An opening lets a breath from the palace rearrange a distant household."
+    },
+    "Moth": {
+      "title": "The horns meet first",
+      "line": 6,
+      "quote": "姤其角",
+      "essay": "I went to my appointment with a stranger and took along the splendid horns by which my friends would know me. They met the stranger first. Moth feels a sudden longing for the soft place on the skull where each of these proud distinctions began, when it was still possible to grow otherwise.",
+      "question": "What would someone have to look past to meet you for the first time?",
+      "turn": "The very features that make a person recognisable keep a stranger at bay."
+    }
+  },
+  {
+    "name": "萃",
+    "Grail": {
+      "title": "The small offering",
+      "line": 2,
+      "quote": "孚乃利用禴",
+      "essay": "The judgment calls for a great animal. The second line admits a slight offering made in trust. Somewhere between the two stands the poorest person at the feast, measuring the cost of a place among us. Grail has a choice of pleasures here. It can taste the magnificence of the gift or the exquisite relief of seeing it accepted.",
+      "question": "Whose absence from your table would a cheaper ceremony cure?",
+      "turn": "A modest offering reveals the price a gathering has put on belonging."
+    },
+    "Heart": {
+      "title": "Two hands in the tumult",
+      "line": 1,
+      "quote": "若號一握為笑",
+      "essay": "A cry rises above the confusion. Two hands find one another and the cry breaks into laughter. Heart begins the assembly twice. The first summons collects bodies in one place. The second passes from palm to palm, until a frightened person can tell by pressure alone that someone has come looking for them.",
+      "question": "How does the last person through the door learn that you were expecting them?",
+      "turn": "A crowd becomes a company when one hand answers another in the confusion."
+    }
+  },
+  {
+    "name": "升",
+    "Forge": {
+      "title": "The grain of the stair",
+      "line": -1,
+      "quote": "積小以高大",
+      "essay": "Cut across a trunk and the tree will disclose every year it spent becoming tall. A new ring sets fast around the last, fixing a season of drought in the very timber of the ascent. Forge works here by accumulation. Even a crooked year acquires the authority to tell the next layer where to begin.",
+      "question": "Which small act of yours is hardening into a condition your future self will inherit?",
+      "turn": "Each small gain sets the shape around which the next must grow."
+    }
+  },
+  {
+    "name": "困",
+    "Grail": {
+      "title": "A prisoner of the banquet",
+      "line": 2,
+      "quote": "困于酒食",
+      "essay": "A man sits down to an excellent dinner and discovers he is trapped. Every dish comes with another reason to be grateful. How can a mouth so generously employed speak of its distress? Grail has found the point at which kindness can purchase silence, even when the host meant only to be kind.",
+      "question": "What has become difficult to tell the person who keeps you fed?",
+      "turn": "A full mouth struggles to speak of the very provision that confines it."
+    },
+    "Winter": {
+      "title": "The sentence that outlives belief",
+      "line": 0,
+      "quote": "有言不信",
+      "essay": "By evening I had given the true account so many times that I could hear myself becoming a liar. Winter puts an end to the hearing. In the silence afterwards there is a curious freedom. I can keep the promise I made in that room long after the last person willing to believe me has gone home.",
+      "question": "Which undertaking survives the loss of your good name?",
+      "turn": "When testimony loses its audience, the promise still has a life to live."
+    }
+  },
+  {
+    "name": "井",
+    "Grail": {
+      "title": "The thirst of the spring",
+      "line": 3,
+      "quote": "井渫不食",
+      "essay": "The mud has been cleared. No one comes to drink. At this depth Grail discovers a hunger on the giving side of the mouth. The keeper leans over the clean water and feels personally refused. Perhaps that ache is the first sign that the town has been asked to quench something in its benefactor.",
+      "question": "Can the people you provide for decline the gift without having to comfort you?",
+      "turn": "An unused well exposes the giver’s own appetite for someone thirsty."
+    },
+    "Heart": {
+      "title": "The day without a bucket",
+      "line": 4,
+      "quote": "井甃，无咎",
+      "essay": "While the mason is down the shaft, the buckets stand idle. A child walking to the next village for water may remember this as the day the well failed. Heart hears the tapping of a trowel far below and recognises a longer beat. The difficult part of maintenance is arranging whose arms will carry the interruption.",
+      "question": "When you stop to mend what everyone relies on, who takes the longer road?",
+      "turn": "The rhythm of daily provision has to make room for a day of repair."
+    },
+    "Knock": {
+      "title": "An uncovered mouth",
+      "line": 6,
+      "quote": "井收勿幕",
+      "essay": "A lid over the well would be an excellent place to carve the keeper’s name. It would also give him the pleasure of being asked to lift it. Knock reaches the top of the shaft and faces its last temptation. A person who has opened a way can make a lifelong office out of standing in it.",
+      "question": "Who could come for water in the morning if you took your key away tonight?",
+      "turn": "The last act of opening is to leave the water within reach of strangers."
+    }
+  },
+  {
+    "name": "革",
+    "Forge": {
+      "title": "Three heats of a sentence",
+      "line": 3,
+      "quote": "革言三就，有孚",
+      "essay": "A proposal goes round the room three times. Each time it comes back in a voice its author could scarcely have imagined. This is a dangerous heat for the maker. By the third circuit the words may finally have the strength to change a law, and the author may have lost the power to say what they mean alone.",
+      "question": "What would you let the people bound by your proposal alter in its making?",
+      "turn": "Repeated deliberation tempers a private intention into a change others can trust."
+    },
+    "Moth": {
+      "title": "The spots beneath the skin",
+      "line": 6,
+      "quote": "君子豹變，小人革面",
+      "essay": "To a leopard the spots are a means of disappearing. To the eye watching from the path they are the plainest evidence of change. Moth takes shelter in this ambiguity. A face arranged to please the new order may hide a creature patiently becoming stranger than any reformer had the courage to ask.",
+      "question": "Which change in you passes for obedience because nobody has looked closely enough?",
+      "turn": "A new face can conceal an inward change too wild for its witnesses."
+    }
+  },
+  {
+    "name": "鼎",
+    "Forge": {
+      "title": "The weight of an appointment",
+      "line": 4,
+      "quote": "鼎折足，覆公餗",
+      "essay": "The cook has done everything beautifully. The leg gives way. Supper for a multitude spreads across the flags and every eye turns at last to the metal beneath the pot. Forge reserves its severest trial for the part of an undertaking that seemed finished before the celebrated work began. A full vessel weighs more than an empty one.",
+      "question": "Which support have you tested only under the weight of a promise?",
+      "turn": "The public meal puts the strength of an unseen support to the proof."
+    },
+    "Grail": {
+      "title": "The scent of pheasant",
+      "line": 3,
+      "quote": "鼎耳革，其行塞，雉膏不食",
+      "essay": "The handles have changed shape and the feast cannot be carried out. The smell of pheasant travels perfectly. Grail presides over that cruel disparity in the reach of things. A kitchen can awaken hunger several streets away while remaining unable to feed a single person on the other side of its own door.",
+      "question": "How far has the promise of your generosity travelled ahead of the meal?",
+      "turn": "The scent reaches everyone while the feast itself remains beyond their hands."
+    }
+  },
+  {
+    "name": "震",
+    "Edge": {
+      "title": "The neighbour’s roof",
+      "line": 6,
+      "quote": "震不于其躬，于其鄰",
+      "essay": "A roof falls in the next courtyard. In the time it takes to say that the house is someone else’s, I have already calculated the distance between our walls. Edge is this swift education in range. The first knowledge I owe to another person’s misfortune is also the knowledge that might save them from the second blow.",
+      "question": "Whom could you warn with the very knowledge that makes you feel safe?",
+      "turn": "A blow next door teaches the listener how far the danger reaches."
+    },
+    "Heart": {
+      "title": "The spoon remembers",
+      "line": 0,
+      "quote": "不喪匕鬯",
+      "essay": "Thunder travels a hundred miles. The ladle travels a few inches from vessel to offering. Heart has spent years teaching the wrist this little journey, until the body can finish an act of care while the mind is still running for its life. A ritual has lent a terrified person a pair of steady hands.",
+      "question": "What would your hands remember to protect in the first second of a shock?",
+      "turn": "The practised wrist carries an offering across the instant when thought deserts it."
+    },
+    "Moth": {
+      "title": "A fortune scattered",
+      "line": 2,
+      "quote": "億喪貝，躋于九陵，勿逐",
+      "essay": "From the ninth hill my scattered wealth looks very like a path home. Moth takes a sly pleasure in the seven days allowed for its return. For one week I may walk about as someone whose worth cannot be counted. On the seventh morning the sound of shells at the door is almost a disappointment.",
+      "question": "Which loss would you secretly like a little longer to get used to?",
+      "turn": "The interval before a loss is made good permits a different self to appear."
+    }
+  },
+  {
+    "name": "艮",
+    "Winter": {
+      "title": "Where a word comes to rest",
+      "line": 5,
+      "quote": "艮其輔，言有孚",
+      "essay": "Winter comes to the jaw. There is a little death available here, the death of a sentence fully formed, exquisitely just, and certain to be remembered for the rest of a marriage. Let the teeth come together. In the space left by that unspoken perfection a clumsier, more trustworthy sentence may yet find its way out.",
+      "question": "What is the most satisfying sentence you could allow to die in your mouth?",
+      "turn": "A perfectly sharpened sentence dies between the teeth and makes room for trust."
+    }
+  },
+  {
+    "name": "漸",
+    "Heart": {
+      "title": "A ledge wide enough for two",
+      "line": 2,
+      "quote": "鴻漸于磐，飲食衎衎",
+      "essay": "After the exposed shore comes a rock broad enough to dine on. Heart would have the geese remember exactly where they ate together. Next year an exhausted bird will look down from the flight and recognise that small allowance of stone. A custom begins when the strongest flyers agree where the weakest may expect to find them.",
+      "question": "Where could someone falling behind be certain of finding you again?",
+      "turn": "A shared meal fixes a resting place in the memory of the flock."
+    },
+    "Moth": {
+      "title": "The feather’s second life",
+      "line": 6,
+      "quote": "其羽可用為儀",
+      "essay": "It took the whole migration to produce an ornament for a ceremony. By the time the feather is lifted in a human hand, its first owner may be a thousand miles away, wearing another. Moth delights in the slowness of this exchange. What a traveller can finally afford to shed becomes someone else’s idea of how to move.",
+      "question": "Which habit have you outgrown that someone younger is just learning from you?",
+      "turn": "A feather the traveller has shed becomes a pattern for the next procession."
+    }
+  },
+  {
+    "name": "歸妹",
+    "Grail": {
+      "title": "An empty basket weighs something",
+      "line": 6,
+      "quote": "女承筐无實，士刲羊无血",
+      "essay": "She holds up an empty basket. He cuts and no blood comes. Each has arrived hungry for the day on which the other will provide substance to the ceremony. Grail knows how a pair can live for years on the intoxicating prospect of their first real meal together. The basket grows heavy in the meantime.",
+      "question": "What have you both been expecting the other to bring into this arrangement?",
+      "turn": "Two appetites can sustain an empty ceremony for a surprisingly long time."
+    },
+    "Knock": {
+      "title": "The missed wedding day",
+      "line": 4,
+      "quote": "歸妹愆期，遲歸有時",
+      "essay": "The appointed day has passed and she is still on this side of the door. The family sees an opportunity closing. Knock hears, in the interval before a second date is agreed, the first faint sound of a bolt on her side. Whoever has a say in when a threshold is crossed has begun to acquire a say in the terms.",
+      "question": "Whose calendar decided when you were supposed to say yes?",
+      "turn": "A delay gives the person being admitted a hand on the bolt."
+    }
+  },
+  {
+    "name": "豐",
+    "Lantern": {
+      "title": "The Dipper at noon",
+      "line": 2,
+      "quote": "日中見斗",
+      "essay": "At the hour appointed for perfect visibility I can see the stars. A splendid observation, precise enough to chart the north, and evidence that something has gone terribly wrong with the day. Lantern turns the instrument upon the conditions of seeing. The most accurate fact in my possession may owe its clarity to the scale of the obstruction.",
+      "question": "What has to be hidden for your strongest piece of evidence to stand out so clearly?",
+      "turn": "The clearest observation of the stars betrays the disappearance of the sun."
+    },
+    "Winter": {
+      "title": "An estate in perfect order",
+      "line": 6,
+      "quote": "窺其戶，闃其无人",
+      "essay": "The larger the house became, the longer a visitor had to wait for an answer. One day the waiting began to be measured in years. Winter can furnish every room of a prosperous life with the things a person meant to enjoy in company. The first thing to vanish was the sound of a footstep answering another.",
+      "question": "Who used to come in without knocking when you had less to protect?",
+      "turn": "The house grows grand enough to preserve its owner’s absence in every room."
+    }
+  },
+  {
+    "name": "旅",
+    "Forge": {
+      "title": "Fire on borrowed ground",
+      "line": 3,
+      "quote": "旅焚其次，喪其僮僕",
+      "essay": "My lodging burned and the person who carried my belongings went away. I had thought of travel as the fire in which I would remake myself. Forge presents the innkeeper’s account. The fuel for a stranger’s transformation may be somebody’s livelihood, and a traveller is peculiarly well placed to leave before the bill arrives.",
+      "question": "Who stays behind to rebuild the place where you changed your life?",
+      "turn": "A traveller’s freedom to begin again can consume another person’s shelter."
+    },
+    "Knock": {
+      "title": "A night under another roof",
+      "line": 2,
+      "quote": "旅即次，懷其資",
+      "essay": "In my own house I am the authority on what the latch means. Tonight I pay a stranger to turn it. Knock finds a peculiar trust in lodging, where the hand that bars the door against danger keeps a key to the room in which I sleep. Only a guest knows the full extent of a host’s discretion.",
+      "question": "What power over your sleep have you quietly entrusted to your host?",
+      "turn": "The key that protects a guest remains in someone else’s keeping."
+    },
+    "Moth": {
+      "title": "One arrow short",
+      "line": 5,
+      "quote": "射雉一矢亡，終以譽命",
+      "essay": "I came to the province with a quiver and no history. Now they know me as the stranger who shot the pheasant. Moth weighs a single lost arrow against the sudden gift of a reputation. Already I can hear them asking me to perform the deed again. A new name has begun to make its old demands.",
+      "question": "Which chance success in a strange place are you afraid will become your profession?",
+      "turn": "A single feat supplies the nameless traveller with a reputation to live up to."
+    }
+  },
+  {
+    "name": "巽",
+    "Knock": {
+      "title": "Under the bed",
+      "line": 2,
+      "quote": "巽在牀下，用史巫紛若",
+      "essay": "Under the bed is a country with a very low sky. To approach it the dignitaries must get down on their knees. The scribes and diviners crowd in behind them. Knock has found an entrance that admits only the humble, and now a whole establishment is on its way into the most private corner of the house.",
+      "question": "When you invited one person into your confidence, which other authorities came with them?",
+      "turn": "A humble approach admits an entire retinue into the most intimate space."
+    },
+    "Moth": {
+      "title": "The bow that goes on bowing",
+      "line": 3,
+      "quote": "頻巽，吝",
+      "essay": "At first I bowed because the room was low. Farther on the ceiling rose. Years later, outdoors, I find myself still inclined a little towards the earth. Moth is fascinated by the point at which adaptation passes into anatomy. The body has become an excellent historian of a house the mind insists it has forgotten.",
+      "question": "Whose low ceiling still determines the way you stand in an open field?",
+      "turn": "Repeated accommodation survives in the body long after the pressure has lifted."
+    }
+  },
+  {
+    "name": "兌",
+    "Grail": {
+      "title": "The taste of a correction",
+      "line": -1,
+      "quote": "君子以朋友講習",
+      "essay": "Two friends sit up late over a difficult passage. Each saves a little of the discovery for the other to make. Grail is in the interval after one has offered a beautiful interpretation and the other draws breath to disagree. To acquire a taste for that breath is to have found a pleasure that flattery can only spoil.",
+      "question": "Whose objection have you begun looking forward to before you have even finished speaking?",
+      "turn": "Friends cultivate a pleasure that depends on hearing where they are wrong."
+    }
+  },
+  {
+    "name": "渙",
+    "Moth": {
+      "title": "The unmaking of the circle",
+      "line": 4,
+      "quote": "渙其群，元吉",
+      "essay": "We were recognised by our manner of laughing at the people outside. Then one of us laughed that way among strangers and found the sound unbearable. Moth takes the company apart one such discovery at a time. Scattered across the town, its former members can at last meet the people they had needed one another to despise.",
+      "question": "What small sign of fellowship would you be ashamed to explain to an outsider?",
+      "turn": "A private circle comes apart and its members acquire a wider kinship."
+    },
+    "Winter": {
+      "title": "An address for the absent",
+      "line": -1,
+      "quote": "先王以享于帝立廟",
+      "essay": "The wind has carried the village in several directions. Someone sets aside a piece of ground and builds a temple. Winter gives the dispersed a meeting place by assigning it first to the absent. Two people who can no longer bear to visit one another may still arrive on the same morning to honour the same dead.",
+      "question": "To whose memory would even the estranged branches of your family make the journey?",
+      "turn": "The dead keep a meeting place for the living after the village scatters."
+    }
+  },
+  {
+    "name": "節",
+    "Edge": {
+      "title": "One gate too many",
+      "line": 2,
+      "quote": "不出門庭，凶",
+      "essay": "At the first line staying in the courtyard was blameless. At the second it brings misfortune. Edge has scarcely moved the blade, yet the cut falls on the other side of a duty. The hardest discrimination is between two mornings on which the gate, the danger and my excellent reasons for staying home all look exactly alike.",
+      "question": "What opportunity will close today if you repeat yesterday’s sensible refusal?",
+      "turn": "A precaution kept one moment too long cuts off the chance to act."
+    },
+    "Winter": {
+      "title": "The afterlife of a ration",
+      "line": 0,
+      "quote": "苦節不可貞",
+      "essay": "When the famine ended we put the little measuring cup on the mantel. My father continued to serve his rice with it until he died. Winter understands the devotion with which survivors keep a bitter rule. There may come a day when the last duty owed to the hungry is to wash the cup and put it back on the shelf.",
+      "question": "Which privation would feel like a betrayal of someone you loved if you let it end?",
+      "turn": "A limit that once preserved life goes on exacting dues from the survivors."
+    }
+  },
+  {
+    "name": "中孚",
+    "Heart": {
+      "title": "The second voice",
+      "line": 2,
+      "quote": "鳴鶴在陰，其子和之",
+      "essay": "The crane calls from the shade. Its young answer in a register the parent can no longer reach. For Heart this is the most delicate achievement of keeping time together. There must be a rest in the older bird’s song, long enough for another set of lungs to take possession of the morning.",
+      "question": "Where in the rhythm of your care is there room for an answer you cannot supply?",
+      "turn": "An answering voice lives in the rest the older singer leaves for it."
+    },
+    "Lantern": {
+      "title": "Another morning for the prisoner",
+      "line": -1,
+      "quote": "議獄緩死",
+      "essay": "A judge convinced of a prisoner’s guilt orders the lamps lit again. Lantern has a cruel reputation, yet here the demand to see the whole matter stays the execution. A living witness can contradict a verdict. The more completely a punishment would extinguish the possibility of correction, the more light a court must be prepared to burn.",
+      "question": "Whose account of events would become impossible to hear if you acted on your certainty today?",
+      "turn": "The search for certainty buys another morning for the person under judgment."
+    }
+  },
+  {
+    "name": "小過",
+    "Edge": {
+      "title": "An inch of suspicion",
+      "line": 3,
+      "quote": "弗過防之，從或戕之",
+      "essay": "There is a footfall behind mine that I have listened to for so long I use it to keep my pace. Edge asks for one extra precaution, the little sideways step that lets a follower come into view. It costs something to look round. For an instant even the dearest companion will see themselves measured as a possible enemy.",
+      "question": "What small precaution would tell you enough to spare a friend a larger accusation?",
+      "turn": "One sideways step brings the familiar footfall behind you into view."
+    },
+    "Moth": {
+      "title": "A cry left overhead",
+      "line": 0,
+      "quote": "飛鳥遺之音，不宜上宜下",
+      "essay": "The bird leaves its voice in the air and drops into the reeds. For a moment an observer can still point, with wonderful confidence, to the place where the singer used to be. Moth admires the economy of this disappearance. A creature may surrender a little altitude and let its reputation go on climbing alone.",
+      "question": "How far could you descend into an ordinary life while the last note still carries?",
+      "turn": "The singer finds cover below while its voice goes on drawing eyes upwards."
+    }
+  },
+  {
+    "name": "既濟",
+    "Forge": {
+      "title": "A rag aboard the finished ship",
+      "line": 4,
+      "quote": "繻有衣袽，終日戒",
+      "essay": "The shipwright keeps a bundle of old clothes aboard the finest vessel of his career. If a seam opens, a sleeve can be driven into it. Forge has learnt a second craft since the launching. It consists in leaving the finished work accessible to the hands that will have to improvise a repair in the dark.",
+      "question": "What have you left within reach of the person who will discover your first mistake?",
+      "turn": "A finished vessel proves its maker’s foresight by the means left aboard to mend it."
+    },
+    "Winter": {
+      "title": "The first hour after victory",
+      "line": 3,
+      "quote": "三年克之",
+      "essay": "The record gives the campaign three years and its conclusion a single verb. Winter begins counting again on the morning after victory. Three years of absence have altered the household to which the victor returns. There is a peculiar grief in arriving home at last and finding that the people you saved have learnt to live without you.",
+      "question": "Which part of the life you fought to recover has already had its last day?",
+      "turn": "The victory ends the campaign and reveals how much of home has ended too."
+    }
+  },
+  {
+    "name": "未濟",
+    "Forge": {
+      "title": "The order of the workshop",
+      "line": -1,
+      "quote": "慎辨物居方",
+      "essay": "Fire climbs away from the water. A little iron placed between them would make a kettle possible, but first the smith must distinguish the things on the bench by the treatment each will bear. Forge begins here in a cool room. The patience to keep two substances apart is a condition of ever bringing them fruitfully together.",
+      "question": "Which two things have you put in the same fire because you are impatient to finish?",
+      "turn": "Before the fire is lit, the maker sorts the materials by what each can bear."
+    },
+    "Knock": {
+      "title": "The last hair through",
+      "line": 0,
+      "quote": "小狐汔濟，濡其尾",
+      "essay": "Ask the fox’s nose and the crossing is over. Ask its tail and the river has scarcely begun to let go. Knock gives the authority to declare a passage complete to the last part of the body to come through. A caravan might adopt the same curious law and let the slowest traveller name the hour of arrival.",
+      "question": "Whose feet are still in the water when you announce that everyone has crossed?",
+      "turn": "The last wet hair has a better claim to judge the crossing than the nose."
+    }
+  }
+]

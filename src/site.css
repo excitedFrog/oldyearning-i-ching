@@ -1,0 +1,20 @@
+/* The public edition has a short header and no navigation bar at the bottom. */
+.bar .brand {
+  color: var(--ink);
+  text-decoration: none;
+}
+.bar .switchTheme {
+  width: 40px;
+  min-height: 40px;
+}
+@media (max-width: 930px) {
+  main {
+    padding-bottom: 12px;
+  }
+}
+@media (max-width: 660px) {
+  .bar {
+    min-height: 58px;
+    padding-bottom: 0;
+  }
+}

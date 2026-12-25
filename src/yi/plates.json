@@ -1,0 +1,578 @@
+[
+  {
+    "alt": "A dragon rising from a hammer to a spark",
+    "prose": "First I hammered a sky out of the dark. By the light of the last blow I saw how far there was to fall.",
+    "aspects": [
+      "Forge",
+      "Lantern"
+    ],
+    "meaning": "The dragon becomes visible by stages. Lantern reveals its place in the sky, and Forge makes the ascent an act of creation with no guarantee of a safe return."
+  },
+  {
+    "alt": "A hand cupped around a seed containing a heart",
+    "prose": "All winter I held the little mouth shut in my hand. By spring it had learnt to eat the field.",
+    "aspects": [
+      "Grail",
+      "Heart"
+    ],
+    "meaning": "The hollow hand shelters a seed. Heart keeps the ground intact through winter. Grail spends its substance to give another body a beginning."
+  },
+  {
+    "alt": "A flowering shoot twisting out of a split seed",
+    "prose": "I had prepared for the hardness of the shell. Nobody told me the earth would be hard too.",
+    "aspects": [
+      "Grail",
+      "Heart",
+      "Knock"
+    ],
+    "meaning": "The seed splits its enclosure, a Knock opening. Grail makes the breach a birth and Heart supplies the stubborn second push."
+  },
+  {
+    "alt": "A spring pouring from the mouth of a blindfolded head",
+    "prose": "Each time I asked, the spring gave back a clearer likeness of my mouth.",
+    "aspects": [
+      "Lantern",
+      "Moth"
+    ],
+    "meaning": "Lantern wants to see what the spring can teach. Moth keeps returning to the water, changing the question until it can live with the reply."
+  },
+  {
+    "alt": "A small empty boat under a suspended drop",
+    "prose": "There is a cup beneath the tongue of every ferryman. Mine filled slowly in the long silence before rain.",
+    "aspects": [
+      "Grail",
+      "Winter"
+    ],
+    "meaning": "The empty boat can wait because Winter suspends the crossing. The great drop belongs to Grail. Waiting grows sharper with thirst."
+  },
+  {
+    "alt": "Two blades meet on a stone, a spark suspended between them",
+    "prose": "We sharpened our accounts of the injury on the same stone. By winter the stone was gone.",
+    "aspects": [
+      "Edge"
+    ],
+    "meaning": "Two blades determine one another’s angle. Edge can sustain a quarrel long after both sides have forgotten the original grievance."
+  },
+  {
+    "alt": "A rank of spearheads under one loose ribbon",
+    "prose": "The smith beat seven names into a single blade. On the morning of the battle there was room on the roll for only one.",
+    "aspects": [
+      "Edge",
+      "Forge"
+    ],
+    "meaning": "Forge turns separate pieces of iron into a common instrument. Edge supplies an adversary and asks whose hand is fit to direct that instrument."
+  },
+  {
+    "alt": "Bowls encircling one dark drop",
+    "prose": "Each evening the bowls come out. We set one for the absent woman. It is the oldest thing we do together.",
+    "aspects": [
+      "Heart"
+    ],
+    "meaning": "Heart binds a circle through the repeated act of returning to it. Its test is whether the centre can keep sustaining a place for each member."
+  },
+  {
+    "alt": "A moth above a cloud clasped by a lock and pale thread",
+    "prose": "A seamstress sewed up the weather with one hair from my head. I have watched the sky for a loose end ever since.",
+    "aspects": [
+      "Knock",
+      "Moth"
+    ],
+    "meaning": "Moth is present in the severed hair. Knock is the possibility of an opening in the clouds. A single slender restraint keeps the weather from changing."
+  },
+  {
+    "alt": "A striped tail curled around a pale bare foot",
+    "prose": "My foot came down as lightly as a thought. Under it I felt the thought breathing.",
+    "aspects": [
+      "Edge",
+      "Knock"
+    ],
+    "meaning": "The tail belongs to an animal capable of answering force with force. Edge knows the risk. Knock measures the instant at which a step becomes a trespass."
+  },
+  {
+    "alt": "A sun, mountains and a river reflected below the horizon",
+    "prose": "There was one night when the mountains had roots in heaven. In the morning the lake had learnt how to hold them.",
+    "aspects": [
+      "Heart",
+      "Knock"
+    ],
+    "meaning": "A passage opens between heaven and earth. Knock lets their positions be exchanged. Heart keeps the traffic going long enough to sustain life."
+  },
+  {
+    "alt": "Two halves of a stair separated by an impossible interval",
+    "prose": "We both kept building. The space between the staircases became the most expensive room in the house.",
+    "aspects": [
+      "Edge",
+      "Winter"
+    ],
+    "meaning": "Edge holds two opposing positions. Winter settles into the silent gap between them, where no exchange survives."
+  },
+  {
+    "alt": "Three figures gathered at a fire under one roof",
+    "prose": "Around the fire we told the stories of our houses. Where the shadows touched, another house stood for an hour.",
+    "aspects": [
+      "Heart",
+      "Lantern"
+    ],
+    "meaning": "Lantern puts a shared purpose in public view. Heart is the warmth that keeps strangers together after the first bright meeting."
+  },
+  {
+    "alt": "An eye in an overflowing cup",
+    "prose": "They gave me the sun to keep. Before nightfall every shut window had become my concern.",
+    "aspects": [
+      "Grail",
+      "Lantern"
+    ],
+    "meaning": "The eye sees everything in the vessel. Grail would have it all. Lantern makes the holder see the claims of others on the same abundance."
+  },
+  {
+    "alt": "A mountain concealed beneath the level earth",
+    "prose": "The surveyor died without reporting the mountain. At dawn the snow beneath our feet was luminous.",
+    "aspects": [
+      "Lantern",
+      "Winter"
+    ],
+    "meaning": "Winter lets the name of the mountain go quiet. Lantern still knows the full height of the thing under the soil."
+  },
+  {
+    "alt": "A drum with a heart, its beat sending ripples into the air",
+    "prose": "Someone struck the drum in the cellar. Three streets away I rose to my feet and called it a decision.",
+    "aspects": [
+      "Grail",
+      "Heart"
+    ],
+    "meaning": "Heart supplies the beat. Grail supplies the pleasure of giving one’s movements over to a crowd. Enthusiasm asks who benefits from the surrender."
+  },
+  {
+    "alt": "Footsteps turn to bird tracks beneath a moth",
+    "prose": "Every mile I borrowed a little of the stranger’s gait. Where the footprints ended I found that my own shoes fitted.",
+    "aspects": [
+      "Moth"
+    ],
+    "meaning": "A winding trail changes the person who follows it. Moth lives in the minute when obedience to another’s path becomes the discovery of a new desire."
+  },
+  {
+    "alt": "A broken wooden bowl revealing a pale grub",
+    "prose": "The rot smelt exactly like my childhood. I held the broken bowl a little longer before I cleaned it.",
+    "aspects": [
+      "Forge",
+      "Winter"
+    ],
+    "meaning": "Winter leaves a trace of an older life in the broken bowl. Forge must disturb the inheritance to make the vessel useful again."
+  },
+  {
+    "alt": "Two figures meeting in the water under a bridge",
+    "prose": "The tide withdrew the privilege of my high window. By evening I could hear what the people on the shore were saying.",
+    "aspects": [
+      "Heart",
+      "Knock"
+    ],
+    "meaning": "Knock crosses the distance that rank used to maintain. Heart is the work of staying close enough to be of use when the tide returns."
+  },
+  {
+    "alt": "An eye looking up from a basin of water",
+    "prose": "I washed before the offering. The water opened its eye and waited to see what I would do with my hands.",
+    "aspects": [
+      "Lantern"
+    ],
+    "meaning": "The eye in the basin reverses the direction of inspection. Lantern makes the observer accountable to the very light they sought."
+  },
+  {
+    "alt": "An iron nail between two rows of teeth",
+    "prose": "The tooth broke first. Only then did we hold the loaf up to the light.",
+    "aspects": [
+      "Edge",
+      "Lantern"
+    ],
+    "meaning": "Lantern locates the obstruction and makes the grounds of judgment visible. Edge commits to the cut that a diagnosis alone cannot make."
+  },
+  {
+    "alt": "A pale mask lifted from a dark face above a moth",
+    "prose": "I scraped off the last of the paint and found the face I had been painting for years.",
+    "aspects": [
+      "Grail",
+      "Lantern",
+      "Moth"
+    ],
+    "meaning": "Grail admires the beautiful surface. Moth loosens its attachment to the face. Lantern reveals how much of that face the mask has already made."
+  },
+  {
+    "alt": "A single fruit hanging from a bare branch beside a moth",
+    "prose": "All night I peeled away what I could spare. In the morning the small bitter fruit still had my name.",
+    "aspects": [
+      "Moth",
+      "Winter"
+    ],
+    "meaning": "Moth wants another layer gone. Winter introduces the possibility of a last layer. The remaining fruit puts a limit on the pleasure of subtraction."
+  },
+  {
+    "alt": "A pale shoot growing through a broken wheel",
+    "prose": "I shut the gate on it in autumn. By midwinter a familiar root had lifted the latch.",
+    "aspects": [
+      "Heart",
+      "Knock",
+      "Winter"
+    ],
+    "meaning": "Winter is at its fullest when one strong line returns below. Knock opens a passage through the frozen wheel. Heart starts the count again."
+  },
+  {
+    "alt": "A moth beside a lantern and the loose end of a cut rope",
+    "prose": "The ox had gone. By noon the village had found a reason for everything except the knot.",
+    "aspects": [
+      "Lantern",
+      "Moth"
+    ],
+    "meaning": "Moth scatters cause and consequence across a village. Lantern’s discipline here lies in admitting exactly how little the tether proves."
+  },
+  {
+    "alt": "A horse and a mountain share a silhouette",
+    "prose": "I made the bit of iron and the reins of time. When I took them off, the horse carried the road in its mouth.",
+    "aspects": [
+      "Edge",
+      "Forge"
+    ],
+    "meaning": "Edge supplies the force of the horse against the bit. Forge gives that force a shape through the daily work of training."
+  },
+  {
+    "alt": "A flowering tree in an open mouth",
+    "prose": "I ate a seed in the spring. Now there are days when the words catch in the branches.",
+    "aspects": [
+      "Grail"
+    ],
+    "meaning": "Grail is both the mouth that eats and the soil from which another appetite grows. The hexagram asks what this exchange is feeding."
+  },
+  {
+    "alt": "A roof beam buckling over a white bed",
+    "prose": "Every night the beam descends the breadth of a hair. I have begun to sleep with my palms up.",
+    "aspects": [
+      "Edge",
+      "Forge",
+      "Winter"
+    ],
+    "meaning": "The beam has been shaped for a task by Forge. Edge takes the load to its limit. Winter waits in the room underneath for the sound that will end it."
+  },
+  {
+    "alt": "Water passing from one black hollow into another",
+    "prose": "The second pit was the precise shape of the first. This time I knew where the water kept its foothold.",
+    "aspects": [
+      "Edge",
+      "Knock"
+    ],
+    "meaning": "Each hollow has an exit that becomes an entrance to another hollow. Knock finds the seam and Edge must meet the danger again on the other side."
+  },
+  {
+    "alt": "An eye burning within a pale lamp flame",
+    "prose": "The wick grew shorter and the room grew clear. I had been measuring the cost in the wrong direction.",
+    "aspects": [
+      "Forge",
+      "Lantern"
+    ],
+    "meaning": "Lantern makes the room legible. Forge consumes the wick in the act of making light. Clear sight comes with a material account."
+  },
+  {
+    "alt": "A drop passing between two hands marked by a cup and a moth",
+    "prose": "She almost touched my hand. I have altered the course of my life for smaller distances.",
+    "aspects": [
+      "Grail",
+      "Moth"
+    ],
+    "meaning": "The gap between the hands gives Grail a promise of contact. Moth makes that tiny disturbance powerful enough to rearrange a life."
+  },
+  {
+    "alt": "A hanging ring stitched together at two breaks",
+    "prose": "I have renewed this vow so often that nothing of the first voice remains. It is still my voice.",
+    "aspects": [
+      "Heart"
+    ],
+    "meaning": "Heart holds the ring together by renewing it. What endures is an act performed again, even as its original material disappears."
+  },
+  {
+    "alt": "A figure slipping through a door and leaving a shadow",
+    "prose": "I paid the watchman with my shadow. Sometimes, towards dusk, I see it returning to its post.",
+    "aspects": [
+      "Edge",
+      "Winter"
+    ],
+    "meaning": "Edge chooses the ground on which a conflict can continue. Winter offers the stranger victory of leaving an empty post for the adversary to face."
+  },
+  {
+    "alt": "A ram caught in a fence of its own making",
+    "prose": "I came to the fence to try my strength. The fence went away with me.",
+    "aspects": [
+      "Edge",
+      "Forge"
+    ],
+    "meaning": "Edge makes pressure answer pressure. Forge asks what the ram’s strength could build if it could be turned away from the fence."
+  },
+  {
+    "alt": "The sun rising above a spiral stair",
+    "prose": "They saw me at the last step and said that I had risen with the sun.",
+    "aspects": [
+      "Forge",
+      "Lantern"
+    ],
+    "meaning": "Forge builds the steps one by one. Lantern shines on the last ascent so fiercely that the labour of making it can disappear from sight."
+  },
+  {
+    "alt": "A lamp burning beneath ice and roots",
+    "prose": "At a certain depth even the sun must go by an assumed name.",
+    "aspects": [
+      "Lantern",
+      "Winter"
+    ],
+    "meaning": "Lantern persists underground where its keeper can still see by it. Winter supplies the protective darkness and the discipline of saying little."
+  },
+  {
+    "alt": "A house whose chimney grows into a bare tree",
+    "prose": "We burned the old table one leg at a time. In every street the smoke smelt of supper.",
+    "aspects": [
+      "Forge",
+      "Heart"
+    ],
+    "meaning": "Heart keeps the hearth going from one meal to the next. Forge turns the life within the house into something that travels beyond it."
+  },
+  {
+    "alt": "Two faces looking apart and sharing a single eye",
+    "prose": "She looked east. I looked west. In the little sleep between us I dreamt with her eye.",
+    "aspects": [
+      "Edge",
+      "Lantern"
+    ],
+    "meaning": "Edge pulls the two profiles apart. Lantern gives them one eye between them, the small shared truth that disagreement cannot divide."
+  },
+  {
+    "alt": "A pale winding pass cutting through a dark mountain",
+    "prose": "From this side the mountain was a wall. On the other side someone had written my address.",
+    "aspects": [
+      "Edge",
+      "Knock"
+    ],
+    "meaning": "The path refuses the traveller. Edge supplies the experience of resistance and Knock suggests that the entrance may be on the other side."
+  },
+  {
+    "alt": "A moth in a dark knot dissolving into rain",
+    "prose": "When the knot opened I found I had been holding both ends. One was quite warm.",
+    "aspects": [
+      "Knock",
+      "Moth"
+    ],
+    "meaning": "Knock opens a way through the knot. Moth recognises with a shock that the person being released was also the one keeping it tied."
+  },
+  {
+    "alt": "Two bowls catching drops under a sliver of moon",
+    "prose": "On the third night I brought only two empty bowls. For the first time we could hear the rain fall in them.",
+    "aspects": [
+      "Grail",
+      "Winter"
+    ],
+    "meaning": "Grail knows the value of an offering by the appetite it could satisfy. Winter empties the bowls until a subtler kind of attention becomes possible."
+  },
+  {
+    "alt": "A branch grafted onto a lightning-struck tree",
+    "prose": "The graft took. Each autumn the tree bears two fruits, one of them extinct.",
+    "aspects": [
+      "Forge",
+      "Heart"
+    ],
+    "meaning": "Forge makes a deliberate cut and joins two kinds of wood. Heart must keep the join alive long after the gardener has gone."
+  },
+  {
+    "alt": "A high reservoir breaking through a thin wall",
+    "prose": "The crack was the length of a word. I had practised it for years before I spoke.",
+    "aspects": [
+      "Edge",
+      "Knock",
+      "Lantern"
+    ],
+    "meaning": "Lantern brings the crack to public notice. Edge makes the decisive break and Knock is the new passage through which everything behind the wall must go."
+  },
+  {
+    "alt": "An open door with a cup in the entrance and a moth above",
+    "prose": "There is a guest in my house who knows only the name I was about to choose.",
+    "aspects": [
+      "Grail",
+      "Knock",
+      "Moth"
+    ],
+    "meaning": "Knock admits an influence under the door. Grail welcomes the guest. Moth is already trying on the name by which the guest addresses it."
+  },
+  {
+    "alt": "A bell surrounded by witnesses at the water",
+    "prose": "They came when the bell fell into the lake. Long after the ripples died, the shore kept the shape of the crowd.",
+    "aspects": [
+      "Grail",
+      "Heart"
+    ],
+    "meaning": "Heart repeats the summons that holds a community together. Grail is the desire to dissolve one’s edges in the gathering and the feast offered at its centre."
+  },
+  {
+    "alt": "A pale staircase sprouting leaves above a buried seed",
+    "prose": "The seed climbed the dark, laying down a stair behind it for each inch of light.",
+    "aspects": [
+      "Forge"
+    ],
+    "meaning": "Forge works almost imperceptibly here. A living thing remakes the resistance of the earth into a stair, one difficult increment at a time."
+  },
+  {
+    "alt": "A glass stranded at the bottom of a dry lake",
+    "prose": "I came to ask the lake for a drink. We spent the afternoon together remembering the sound of water.",
+    "aspects": [
+      "Grail",
+      "Winter"
+    ],
+    "meaning": "The glass remembers the shape of a drink. Winter has taken the lake away and Grail has left the thirst perfectly intact."
+  },
+  {
+    "alt": "A bucket with a heart, dripping into a well",
+    "prose": "They lengthened the rope with the hair of everyone who had left. The first bucket was for the road.",
+    "aspects": [
+      "Grail",
+      "Heart",
+      "Knock"
+    ],
+    "meaning": "Knock finds a passage to the hidden water. Grail gives the town a reason to draw it. Heart repairs the rope for people who have yet to arrive."
+  },
+  {
+    "alt": "A striped skin hanging empty from a bent nail",
+    "prose": "On its hook the old skin still reaches for the door when it hears your step.",
+    "aspects": [
+      "Forge",
+      "Moth"
+    ],
+    "meaning": "Moth experiences the old shape as something that can be shed. Forge faces the harder question of what can actually be made once it has gone."
+  },
+  {
+    "alt": "A three-legged cauldron with a star rising in the steam",
+    "prose": "I put in three things that could never be reconciled. At supper nobody asked for the recipe.",
+    "aspects": [
+      "Forge",
+      "Grail"
+    ],
+    "meaning": "The heat of Forge makes the ingredients inseparable. Grail brings the guests whose hunger gives that transformation a purpose."
+  },
+  {
+    "alt": "A hand holding a spoon steady beneath a moth and lightning",
+    "prose": "I remember the roof coming off. I remember the exact weight of the spoon.",
+    "aspects": [
+      "Edge",
+      "Heart",
+      "Moth"
+    ],
+    "meaning": "Edge is the violence of the interruption. Moth scatters the familiar order of the room. Heart is the extraordinary fact that the hand goes on holding the spoon."
+  },
+  {
+    "alt": "Mountains with the profiles of two resting figures",
+    "prose": "For once I did not turn to see who followed. A mountain grew from the place between my shoulders.",
+    "aspects": [
+      "Winter"
+    ],
+    "meaning": "Winter finds an exact place for a motion to end. Stillness can have the substance of a mountain, even when no one comes to observe it."
+  },
+  {
+    "alt": "Migrating geese, a moth and a falling feather",
+    "prose": "Each autumn the geese return by a staircase no one has seen. In the night I count the landings.",
+    "aspects": [
+      "Heart",
+      "Moth"
+    ],
+    "meaning": "Heart keeps the migrations recurring. Moth leaves a feather at each stage, evidence that fidelity to a route can change the traveller."
+  },
+  {
+    "alt": "A wedding sleeve held above an empty basket",
+    "prose": "The sleeves were long enough to hide our hands. Neither of us could tell what the other had brought.",
+    "aspects": [
+      "Grail",
+      "Knock"
+    ],
+    "meaning": "Knock admits someone into a household on another person’s terms. Grail is the longing powerful enough to make an empty basket seem sufficient."
+  },
+  {
+    "alt": "The stars visible in full daylight over a shuttered house",
+    "prose": "At noon the stars came out. There was no one left in the house to contradict me.",
+    "aspects": [
+      "Lantern",
+      "Winter"
+    ],
+    "meaning": "Lantern exposes the whole scene at noon. Winter is already there in the vacant house and the impossible appearance of night at the height of day."
+  },
+  {
+    "alt": "A cloaked traveller walking away from a burning nest",
+    "prose": "In every inn I asked for a room facing home. At the last inn they gave me a mirror.",
+    "aspects": [
+      "Forge",
+      "Knock",
+      "Moth"
+    ],
+    "meaning": "Forge consumes the temporary shelter. Moth tries out another self in every inn. Knock makes the traveller dependent on the hospitality of the next door."
+  },
+  {
+    "alt": "A moth over a ribbon of wind threading three arched openings",
+    "prose": "The wind has repeated one word at my window for so many years that I pronounce it in my own accent.",
+    "aspects": [
+      "Knock",
+      "Moth"
+    ],
+    "meaning": "Knock is the breach made without a visible key. Moth is the whisper that gets inside so thoroughly it begins to sound like one’s own voice."
+  },
+  {
+    "alt": "Two tilted cups sharing a single stream",
+    "prose": "Between the cup and the mouth there is a moment when we are both thirsty.",
+    "aspects": [
+      "Grail"
+    ],
+    "meaning": "Grail is the pleasure of passing the cup and the thirst called into being by the offer. Joy has the peculiar power to multiply its own occasions."
+  },
+  {
+    "alt": "A face breaking apart into ice and a pale moth",
+    "prose": "By the time I reached the other bank my face had gone downstream. Each child on the shore had a piece of it.",
+    "aspects": [
+      "Moth",
+      "Winter"
+    ],
+    "meaning": "Winter gives the face a shape in ice. Moth takes the pieces downstream. The dissolution of a private likeness makes a public gift possible."
+  },
+  {
+    "alt": "A measuring rod standing upright in the rising water",
+    "prose": "They marked the flood on the wall at a child’s height. We still ask the children to stand against it.",
+    "aspects": [
+      "Edge",
+      "Winter"
+    ],
+    "meaning": "Edge draws a line against the rising water. Winter remembers the height of a flood after it has gone. A useful limit can harden into a relic."
+  },
+  {
+    "alt": "A crane calling and a smaller bird answering it among the reeds",
+    "prose": "I called from the reeds, expecting an echo. The note that came back was a little higher and drew breath.",
+    "aspects": [
+      "Heart",
+      "Lantern"
+    ],
+    "meaning": "A call carries across the reeds because Heart holds the bond. Lantern lets the caller hear a small revealing difference between an answer and an echo."
+  },
+  {
+    "alt": "A bird flying so low its shadow touches its breast",
+    "prose": "The bird kept so close to the earth that the shadow could hear its heart. The hunter listened to the sky.",
+    "aspects": [
+      "Edge",
+      "Moth"
+    ],
+    "meaning": "Edge is the hunter’s line of sight. Moth finds a survival in being almost indistinguishable from a passing shadow."
+  },
+  {
+    "alt": "A seam of fire under a covered pot of water",
+    "prose": "I set the last tile in its place. The sound that followed was the first drop of water striking the stove.",
+    "aspects": [
+      "Forge",
+      "Winter"
+    ],
+    "meaning": "Forge has brought fire and water into a working relationship. Winter begins at the instant the work is declared finished, in the cooling of the pot."
+  },
+  {
+    "alt": "A fox leaping between rocks with the tip of its tail still in the water",
+    "prose": "The fox made the opposite bank with all but the tip of its tail. The river is still turning that last red hair over in its mouth.",
+    "aspects": [
+      "Forge",
+      "Knock"
+    ],
+    "meaning": "Knock offers a passage to the shore. Forge must make a new arrangement of elements that are still pulling apart. The last wet hair keeps the work unfinished."
+  }
+]
