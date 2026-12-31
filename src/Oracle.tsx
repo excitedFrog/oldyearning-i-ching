@@ -362,12 +362,14 @@ function Table({ r, at, throws }: { r: Reading; at: number; throws: Throw[] }) {
         <ol>
           <li>先看世应。世是问卦的人，应是对方或所问之事的另一头。</li>
           <li>
-            再按所问取用神。问事业、官司看官鬼，问钱财看妻财，问文书、考试、房屋看父母，问子女、解忧看子孙，问同辈、竞争看兄弟。
+            再按所问取用神。问事业、官司看官鬼，问钱财看妻财，问文书、考试、房屋看父母，问子女、解忧看子孙，问同辈、竞争看兄弟。问感情婚姻，男看妻财，女看官鬼。问疾病，官鬼是病，子孙是医药。
           </li>
           <li>
             看用神与世爻强弱。月支、日支和变爻生它或与它同类，便得力。克它，便受制。逢空，是眼下还落不到实处。
           </li>
-          <li>两者得力，事情较顺。受制或逢空，宜缓，或先补足所缺。</li>
+          <li>
+            两者得力为吉，事可成。受制或逢空为凶，或一时不成。问疾病则以官鬼衰、子孙旺为吉。
+          </li>
         </ol>
         <h4>体例</h4>
         <p>
@@ -377,7 +379,7 @@ function Table({ r, at, throws }: { r: Reading; at: number; throws: Throw[] }) {
           世为占问者，应为与之相对的人或事。六神依日干起排。「空」表示该爻的地支在本旬中轮空。
         </p>
         <p className="muted">
-          本爻与变爻都以本卦所属宫的五行为「我」来定六亲。同我者为兄弟，我生者为子孙，我克者为妻财，克我者为官鬼，生我者为父母。纳甲排盘供参照，不影响上文卦爻辞的选取。
+          本爻与变爻都以本卦所属宫的五行为「我」来定六亲。同我者为兄弟，我生者为子孙，我克者为妻财，克我者为官鬼，生我者为父母。读哪一条卦爻辞，不由纳甲决定。
         </p>
       </div>
     </details>
@@ -543,8 +545,8 @@ function Result({
         />
         <Both
           text={{
-            zh: "卦辞、爻辞属于经文。《彖传》释卦辞，《大象》由卦象引出行动，《小象》逐爻释义。今读与白话为本书撰写的解说。古代的婚姻、礼制和刑罚须放回当时的语境中理解。",
-            en: "The judgments and line texts are the classic itself. The Tuan explains the judgment, the Great Image draws an action from the figure, and the Small Images explain each line. The modern Chinese notes were written for this book. Read ancient marriage, ritual and punishment in the setting of their time.",
+            zh: "卦辞、爻辞属于经文。《彖传》释卦辞，《大象》由卦象引出行动，《小象》逐爻释义。今读与白话为本书撰写的解说。",
+            en: "The judgments and line texts are the classic itself. The Tuan explains the judgment, the Great Image draws an action from the figure, and the Small Images explain each line. The modern Chinese notes were written for this book.",
           }}
         />
         <Both
