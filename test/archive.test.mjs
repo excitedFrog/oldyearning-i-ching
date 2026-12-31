@@ -62,7 +62,7 @@ test("Export and import round trip, and skip damaged entries", async () => {
   const broken = [
     cast(5, { throws: [] }),
     cast(5, { at: -1 }),
-    cast(5, { question: "x".repeat(221) }),
+    cast(5, { question: "x".repeat(4001) }),
     cast(5, { id: "<img>" }),
     cast(5, { throws: Array(6).fill({ value: 7, faces: [3, 3, 3] }) }),
     null,

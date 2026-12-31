@@ -1,4 +1,10 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -112,6 +118,13 @@ function Casting({
   show: () => void;
 }) {
   const [manual, setManual] = useState(false);
+  const box = useRef<HTMLTextAreaElement>(null);
+  useLayoutEffect(() => {
+    // The field is as tall as the question, up to the limit in the style sheet.
+    const field = box.current!;
+    field.style.height = "";
+    if (question) field.style.height = field.scrollHeight + 2 + "px";
+  }, [question]);
   const n = throws.length;
   const last = throws.at(-1);
   return (
@@ -121,11 +134,13 @@ function Casting({
           <Label zh="何事来问？" en="What draws you here?" />
         </h2>
         <label className="question">
-          <input
+          <textarea
+            ref={box}
+            rows={1}
             aria-label="所问之事 Your question"
             autoComplete="off"
             spellCheck={false}
-            maxLength={220}
+            maxLength={4000}
             placeholder="所问之事，可以不写 Your question (optional)"
             value={question}
             onChange={(e) => ask(e.target.value)}

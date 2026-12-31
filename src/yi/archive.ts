@@ -32,7 +32,7 @@ export function reading(value: unknown): SavedCast | null {
   if (typeof id !== "string" || !/^[0-9a-f-]{8,40}$/i.test(id)) return null;
   if (!Number.isSafeInteger(at) || (at as number) < 0 || (at as number) > 4e12)
     return null;
-  if (typeof question !== "string" || question.length > 220) return null;
+  if (typeof question !== "string" || question.length > 4000) return null;
   if (!Array.isArray(throws) || throws.length !== 6) return null;
   const rows: Throw[] = [];
   for (const entry of throws) {

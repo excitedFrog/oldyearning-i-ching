@@ -114,11 +114,18 @@ html[data-mantine-color-scheme="dark"] {
   display: block;
   width: min(100%, 500px);
 }
-.castSurface input:not([type="checkbox"]) {
+.castSurface textarea {
   margin: 0;
+  min-height: 54px;
+  max-height: 40dvh;
+  overflow: hidden auto;
+  resize: none;
   background: #fffef9b8;
   text-align: center;
   border-color: #bfc9bc;
+}
+.castSurface textarea::placeholder {
+  white-space: nowrap;
 }
 .castSurface small {
   margin: 8px 0;
@@ -334,6 +341,7 @@ html[data-mantine-color-scheme="dark"] {
 }
 .asked {
   overflow-wrap: anywhere;
+  white-space: pre-line;
   font: italic 450 clamp(22px, 2vw, 32px)/1.3 var(--serif);
 }
 .castTop {
@@ -948,7 +956,7 @@ html[data-mantine-color-scheme="dark"] {
   --band: 4.5px;
   width: 38px;
 }
-.castSurface .question input {
+.castSurface .question textarea {
   font-size: 16px;
 }
 @media (min-width: 930px) and (max-height: 800px) {
@@ -1618,9 +1626,7 @@ html[data-mantine-color-scheme="dark"] .formCard[aria-pressed="true"] {
 html[data-mantine-color-scheme="dark"] .castSurface {
   background: var(--subtle);
 }
-html[data-mantine-color-scheme="dark"]
-  .castSurface
-  input:not([type="checkbox"]) {
+html[data-mantine-color-scheme="dark"] .castSurface textarea {
   background: var(--bg);
   border-color: var(--muted);
 }
