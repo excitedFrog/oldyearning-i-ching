@@ -1,0 +1,10 @@
+{
+  // Serves the built site as static files, without any code. `npm run deploy`
+  // takes the hostname from SITE_HOST, so it is not written here.
+  "name": "yearning-i-ching",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  "assets": { "directory": "./dist" },
+}

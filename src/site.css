@@ -7,6 +7,19 @@
   width: 40px;
   min-height: 40px;
 }
+.counted {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto 14px;
+  color: var(--muted);
+}
+.counted small {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.counted span {
+  display: block;
+}
 @media (max-width: 930px) {
   main {
     padding-bottom: 12px;

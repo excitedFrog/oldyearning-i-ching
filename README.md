@@ -18,7 +18,9 @@ It is made for reflection and entertainment. It predicts nothing.
 
 ## Your readings stay with you
 
-There is no server, account or tracking. Finished readings and their questions are saved in your browser's local storage. Use **Export** in History to keep a copy, because clearing site data deletes them. **Import** adds the readings from such a file.
+There is no account, and readings and questions are never sent anywhere. Finished readings and their questions are saved in your browser's local storage. Use **Export** in History to keep a copy, because clearing site data deletes them. **Import** adds the readings from such a file.
+
+A build with a `VITE_ANALYTICS_TOKEN` counts visits with [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/), which uses no cookies, and says so at the foot of the page. The counter runs in a separate empty page, `visit.html`, and is not given your readings, your questions or the section you are in. A build without the token has no counter.
 
 ## Run it
 

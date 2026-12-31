@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "deploy": ": \"${SITE_HOST:?Set SITE_HOST to the hostname}\" && npm test && npm run build && npx --yes wrangler@4.151.3 deploy --domain \"$SITE_HOST\""
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.2.8",
