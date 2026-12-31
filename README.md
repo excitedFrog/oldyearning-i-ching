@@ -2,11 +2,11 @@
 
 **[打开 Open it](https://excitedfrog.github.io/oldyearning-i-ching/)**
 
-一部可在浏览器里翻开的《易经》。掷三枚铜钱，读本卦与变、互、错、综四卦，再看六十四张牌如何将经文与《密教模拟器》的八项准则并置。中英对照，中文在前。供静思与消遣之用，不作预言。卦与所问之事只存在你自己的浏览器里。
+一部可在浏览器里翻开的《易经》。掷三枚铜钱，读本卦与变、互、错、综四卦，再看六十四张牌如何将经文与《密教模拟器》的八项准则并置。中英对照，中文在前。供静思与消遣之用。卦与所问之事只存在你自己的浏览器里。
 
 An illustrated Book of Changes for the browser. Cast three coins, read the figure and its four relatives, and browse 64 cards that set the classical text beside eight principles from _Cultist Simulator_.
 
-It is made for reflection and entertainment. It predicts nothing.
+It is made for reflection and entertainment.
 
 ## What it does
 
@@ -18,9 +18,7 @@ It is made for reflection and entertainment. It predicts nothing.
 
 ## Your readings stay with you
 
-There is no account, and readings and questions are never sent anywhere. Finished readings and their questions are saved in your browser's local storage. Use **Export** in History to keep a copy, because clearing site data deletes them. **Import** adds the readings from such a file.
-
-A build with a `VITE_ANALYTICS_TOKEN` counts visits with [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/), which uses no cookies, and says so at the foot of the page. The counter runs in a separate empty page, `visit.html`, and is not given your readings, your questions or the section you are in. A build without the token has no counter.
+There is no server, account or tracking. Finished readings and their questions are saved in your browser's local storage. Use **Export** in History to keep a copy, because clearing site data deletes them. **Import** adds the readings from such a file.
 
 ## Run it
 

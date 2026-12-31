@@ -534,8 +534,8 @@ function Result({
         />
         <Both
           text={{
-            zh: "渴慕一栏与八项准则是另写的沉思，供人审视一个决定，不作预言。",
-            en: "The Yearning lines and the eight Principles are separate reflections. They offer a way to examine a decision and make no prediction.",
+            zh: "渴慕一栏与八项准则是为本书另写的文字，不属于经传。",
+            en: "The Yearning lines and the eight Principles were written for this book. They are not part of the classic.",
           }}
         />
         <div className="bookSources">
@@ -829,19 +829,12 @@ export default function Oracle({
           show={() => finish(throws, at)}
         />
       )}
-      {section === 0 && !reading && (
+      {section === 0 && !reading && store && saved.current && !result && (
         <small className="castingNote">
-          {store && saved.current && !result ? (
-            <Label
-              zh="改动已完成的卦，会另存一卦。"
-              en="Editing a completed cast saves a new reading."
-            />
-          ) : (
-            <Label
-              zh="供静思之用，不作预言。"
-              en="For reflection. It predicts nothing."
-            />
-          )}
+          <Label
+            zh="改动已完成的卦，会另存一卦。"
+            en="Editing a completed cast saves a new reading."
+          />
         </small>
       )}
       {(section === 1 || section === 2 || reading) && <Credit />}
